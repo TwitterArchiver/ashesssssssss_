@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116895293115371544",
+    "created_at": "2026-11-01T14:09:02.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T15:09:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116895293115371544"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2114052131049373696",
+          "start": 3,
+          "username": "t6r3x"
+        },
+        {
+          "end": 22,
+          "id": "2101729579048329216",
+          "start": 11,
+          "username": "Kanatassss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116895293115371544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116851365792432617",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @t6r3x: @Kanatassss 彭妈妈嘴里"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116895293115371544",
+        "created_at": "2026-11-01T14:09:02.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:09:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116895293115371544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2114052131049373696",
+              "start": 3,
+              "username": "t6r3x"
+            },
+            {
+              "end": 22,
+              "id": "2101729579048329216",
+              "start": 11,
+              "username": "Kanatassss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116895293115371544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116851365792432617",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @t6r3x: @Kanatassss 彭妈妈嘴里"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114052131049373696",
+        "conversation_id": "2116822224183378192",
+        "created_at": "2026-11-01T11:14:29.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116851365792432617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2101729579048329216",
+              "start": 0,
+              "username": "Kanatassss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116851365792432617",
+        "in_reply_to_user_id": "2101729579048329216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 106,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116851198670041372",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kanatassss 彭妈妈嘴里"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2116895293115371544",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 228,
+          "like_count": 7417,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 1087
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T17:52:18.000Z",
+        "description": "最新大头报：这个男人正在抗200斤麦子注意！他没有换肩\n我的口球下来了",
+        "id": "2114052131049373696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116895203663708411",
+        "name": "习近平（二世）",
+        "pinned_tweet_id": "2114053629590241705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114052131049373696/1792864502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114052553436749825/6w91_gS__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 583,
+          "like_count": 837,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 657
+        },
+        "url": "",
+        "username": "t6r3x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T17:48:03.000Z",
+        "description": "",
+        "id": "2101729579048329216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116851198670041372",
+        "name": "Kanata",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101729579048329216/1790582643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104481982818525184/pdyuPW4f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 84,
+          "like_count": 6550,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 341
+        },
+        "url": "",
+        "username": "Kanatassss",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

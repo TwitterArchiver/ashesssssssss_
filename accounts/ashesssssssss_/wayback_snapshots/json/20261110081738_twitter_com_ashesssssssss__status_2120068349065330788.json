@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116415567930478963",
+    "created_at": "2026-11-10T08:17:38.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:17:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120068349065330788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1707351899551490048",
+          "start": 0,
+          "username": "FhtgKey"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120068349065330788",
+    "in_reply_to_user_id": "1707351899551490048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116415567930478963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FhtgKey 我要玩😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2457,
+        "media_key": "3_2116415549307846656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8EupWbgAA6hR1.jpg",
+        "width": 3276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116415567930478963",
+        "created_at": "2026-11-10T08:17:38.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:17:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120068349065330788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1707351899551490048",
+              "start": 0,
+              "username": "FhtgKey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120068349065330788",
+        "in_reply_to_user_id": "1707351899551490048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116415567930478963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FhtgKey 我要玩😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116415549307846656"
+          ]
+        },
+        "author_id": "1707351899551490048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116415567930478963",
+        "created_at": "2026-10-31T06:22:47.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T07:22:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116415567930478963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6W0vPNGxoB",
+              "end": 29,
+              "expanded_url": "https://x.com/FhtgKey/status/2116415567930478963/photo/1",
+              "media_key": "3_2116415549307846656",
+              "start": 6,
+              "url": "https://t.co/6W0vPNGxoB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116415567930478963",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116415549307846656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 194,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "换新电脑了 https://t.co/6W0vPNGxoB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2120068349065330788",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 244,
+          "like_count": 8415,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1277
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-28T11:09:57.000Z",
+        "description": "分享。",
+        "id": "1707351899551490048",
+        "is_identity_verified": false,
+        "location": "京都/厦门",
+        "most_recent_tweet_id": "2119978703476432982",
+        "name": "日落向日葵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707351899551490048/1782213736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105096565031665664/Lx_YU0PC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 45,
+          "like_count": 894,
+          "listed_count": 0,
+          "media_count": 238,
+          "tweet_count": 990
+        },
+        "url": "",
+        "username": "FhtgKey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2127380639070785928",
+    "created_at": "2026-11-30T20:25:30.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T21:25:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127499283842965859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1998633997623300096",
+          "start": 0,
+          "username": "17kxscvooo45974"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127499283842965859",
+    "in_reply_to_user_id": "1998633997623300096",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127380639070785928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@17kxscvooo45974 好惨。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2127380639070785928",
+        "created_at": "2026-11-30T20:25:30.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T21:25:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127499283842965859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1998633997623300096",
+              "start": 0,
+              "username": "17kxscvooo45974"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127499283842965859",
+        "in_reply_to_user_id": "1998633997623300096",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127380639070785928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@17kxscvooo45974 好惨。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1998633997623300096",
+        "conversation_id": "2127380639070785928",
+        "created_at": "2026-11-30T12:34:03.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:34:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127380639070785928"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127380639070785928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 655,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我之前没有钱看心理医生，我拿着400去找陪聊，聊着聊着，他就问我是不是喜欢他，让我给他语音直播间刷一万，又问我吃什么，我说我去吃牛蛙，他说他也要吃，要我打钱给他，zfbwx银行卡都可以，我拒绝了，他发现我没有变成给他上供的鱼，于是对我的态度很差，并且删除好友威胁。然后我就去买药od了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2127499283842965859",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 303,
+          "like_count": 10604,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1603
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-10T06:00:59.000Z",
+        "description": "https://t.co/rqEXqYd8UE\n长时间不更新就是去到啊偏星球了",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/liyuexi437387",
+                "end": 23,
+                "expanded_url": "https://t.me/liyuexi437387",
+                "start": 0,
+                "url": "https://t.co/rqEXqYd8UE"
+              }
+            ]
+          }
+        },
+        "id": "1998633997623300096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127384509675114625",
+        "name": "力月西437387🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1998633997623300096/1793963779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089300666359664640/x2Seu3j3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 449,
+          "like_count": 935,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 345
+        },
+        "url": "",
+        "username": "17kxscvooo45974",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

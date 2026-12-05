@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2128346646803255385",
+    "created_at": "2026-12-03T04:44:50.000Z",
+    "display_text_range": [
+      7,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T05:44:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128349719269408879"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2125163250828607489",
+          "start": 0,
+          "username": "rk4xe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128349719269408879",
+    "in_reply_to_user_id": "2125163250828607489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128346646803255385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rk4xe 🐔哥"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1402,
+        "media_key": "3_2128346638184050688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYln_a_bcAAce1s.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2128346646803255385",
+        "created_at": "2026-12-03T04:44:50.000Z",
+        "display_text_range": [
+          7,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:44:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128349719269408879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2125163250828607489",
+              "start": 0,
+              "username": "rk4xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128349719269408879",
+        "in_reply_to_user_id": "2125163250828607489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128346646803255385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rk4xe 🐔哥"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128346638184050688"
+          ]
+        },
+        "author_id": "2125163250828607489",
+        "conversation_id": "2128346646803255385",
+        "created_at": "2026-12-03T04:32:38.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:32:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128346646803255385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MMPguCCOd8",
+              "end": 25,
+              "expanded_url": "https://x.com/rk4xe/status/2128346646803255385/photo/1",
+              "media_key": "3_2128346638184050688",
+              "start": 2,
+              "url": "https://t.co/MMPguCCOd8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128346646803255385",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128346638184050688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "😨 https://t.co/MMPguCCOd8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2128349719269408879",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 309,
+          "like_count": 10817,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1627
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-24T09:43:28.000Z",
+        "description": "我是巧克力二世，改名防晶避避风头💊都回 友见证友跨友所有人 重度dxm爱好者 17岁身高163体重80斤 性别男 取向男 爱好男",
+        "id": "2125163250828607489",
+        "is_identity_verified": false,
+        "location": "距离你1.7公里",
+        "most_recent_tweet_id": "2128348524924571693",
+        "name": "蔡徐坤爱od",
+        "pinned_tweet_id": "2127609584353427619",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125163250828607489/1795532582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 455,
+          "following_count": 396,
+          "like_count": 965,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 584
+        },
+        "url": "",
+        "username": "rk4xe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2105911857748070777",
+    "created_at": "2026-10-29T10:20:27.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:20:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115750606229144056"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2105673952630882304",
+          "start": 0,
+          "username": "xiaohaijiegalf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115750606229144056",
+    "in_reply_to_user_id": "2105673952630882304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105911857748070777",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaohaijiegalf 我好像见过你。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2544,
+        "media_key": "3_2105911823698718721",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmzpWPbcAEArHJ.jpg",
+        "width": 3723
+      },
+      {
+        "height": 2337,
+        "media_key": "3_2105911834079531009",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmzp86aEAE8fUa.jpg",
+        "width": 1625
+      },
+      {
+        "height": 2301,
+        "media_key": "3_2105911843927814144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmzqhma8AASm5v.jpg",
+        "width": 1352
+      },
+      {
+        "height": 1718,
+        "media_key": "3_2105911851334959104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmzq9MbAAAB-X0.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2105911857748070777",
+        "created_at": "2026-10-29T10:20:27.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:20:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115750606229144056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2105673952630882304",
+              "start": 0,
+              "username": "xiaohaijiegalf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115750606229144056",
+        "in_reply_to_user_id": "2105673952630882304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105911857748070777",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaohaijiegalf 我好像见过你。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105911823698718721",
+            "3_2105911834079531009",
+            "3_2105911843927814144",
+            "3_2105911851334959104"
+          ]
+        },
+        "author_id": "2105673952630882304",
+        "conversation_id": "2105911857748070777",
+        "created_at": "2026-10-02T06:44:47.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T07:44:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105911857748070777"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 4,
+              "tag": "伪娘"
+            },
+            {
+              "end": 12,
+              "start": 9,
+              "tag": "男娘"
+            },
+            {
+              "end": 16,
+              "start": 13,
+              "tag": "雌堕"
+            },
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "女装"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x58lIG0mRq",
+              "end": 44,
+              "expanded_url": "https://x.com/xiaohaijiegalf/status/2105911857748070777/photo/1",
+              "media_key": "3_2105911823698718721",
+              "start": 21,
+              "url": "https://t.co/x58lIG0mRq"
+            },
+            {
+              "display_url": "pic.x.com/x58lIG0mRq",
+              "end": 44,
+              "expanded_url": "https://x.com/xiaohaijiegalf/status/2105911857748070777/photo/1",
+              "media_key": "3_2105911834079531009",
+              "start": 21,
+              "url": "https://t.co/x58lIG0mRq"
+            },
+            {
+              "display_url": "pic.x.com/x58lIG0mRq",
+              "end": 44,
+              "expanded_url": "https://x.com/xiaohaijiegalf/status/2105911857748070777/photo/1",
+              "media_key": "3_2105911843927814144",
+              "start": 21,
+              "url": "https://t.co/x58lIG0mRq"
+            },
+            {
+              "display_url": "pic.x.com/x58lIG0mRq",
+              "end": 44,
+              "expanded_url": "https://x.com/xiaohaijiegalf/status/2105911857748070777/photo/1",
+              "media_key": "3_2105911851334959104",
+              "start": 21,
+              "url": "https://t.co/x58lIG0mRq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105911857748070777",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105911823698718721"
+          },
+          {
+            "media_key": "3_2105911834079531009"
+          },
+          {
+            "media_key": "3_2105911843927814144"
+          },
+          {
+            "media_key": "3_2105911851334959104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 396,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "男婊子 #伪娘  #男娘 #雌堕 #女装 https://t.co/x58lIG0mRq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2115750606229144056",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 215,
+          "like_count": 7100,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 1014
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T15:01:56.000Z",
+        "description": "A crossdressing boy from China",
+        "id": "2105673952630882304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115395979096821922",
+        "name": "Dog in a lock",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105673952630882304/1793201018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115464065422352384/8NKaAGZT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 57,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "xiaohaijiegalf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

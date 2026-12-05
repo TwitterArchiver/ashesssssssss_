@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2112882899548852398",
+    "created_at": "2026-10-21T13:48:39.000Z",
+    "display_text_range": [
+      24,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T14:48:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112903898713231413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1454495858083307521",
+          "start": 0,
+          "username": "BBY16lab"
+        },
+        {
+          "end": 23,
+          "id": "1746154652981506048",
+          "start": 10,
+          "username": "1984Nineteen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112903898713231413",
+    "in_reply_to_user_id": "1908794052973084672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112899070515941616",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BBY16lab @1984Nineteen 他说他没打过"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2112882899548852398",
+        "created_at": "2026-10-21T13:48:39.000Z",
+        "display_text_range": [
+          24,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:48:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112903898713231413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            },
+            {
+              "end": 23,
+              "id": "1746154652981506048",
+              "start": 10,
+              "username": "1984Nineteen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112903898713231413",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112899070515941616",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab @1984Nineteen 他说他没打过"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2112882899548852398",
+        "created_at": "2026-10-21T13:29:28.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:29:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112899070515941616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            },
+            {
+              "end": 23,
+              "id": "1746154652981506048",
+              "start": 10,
+              "username": "1984Nineteen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112899070515941616",
+        "in_reply_to_user_id": "1454495858083307521",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112882899548852398",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab @1984Nineteen"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2112903898713231413",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 206,
+          "like_count": 6203,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 914
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T17:10:26.000Z",
+        "description": "锡/锡锡/小锡   友一切 成分复杂\n真心碎碎念…  （内容可能会比较混乱 涉及自伤💊等行为）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tatewa",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tatewa",
+                "start": 0,
+                "url": "https://t.co/ubKpF5IuxD"
+              }
+            ]
+          }
+        },
+        "id": "1454495858083307521",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112903540457054322",
+        "name": "锡色蝶",
+        "pinned_tweet_id": "2100137256354742486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454495858083307521/1642517325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926128381436833793/eLQht1TC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1422,
+          "following_count": 1039,
+          "like_count": 33339,
+          "listed_count": 4,
+          "media_count": 228,
+          "tweet_count": 4935
+        },
+        "url": "https://t.co/ubKpF5IuxD",
+        "username": "BBY16lab",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-13T12:58:29.000Z",
+        "description": "一些碎碎念",
+        "id": "1746154652981506048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103531463362969712",
+        "name": "Antecanis",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1746154652981506048/1792330270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023801312446693376/sMaBfzZN_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 19,
+          "like_count": 195,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 134
+        },
+        "url": "",
+        "username": "1984Nineteen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

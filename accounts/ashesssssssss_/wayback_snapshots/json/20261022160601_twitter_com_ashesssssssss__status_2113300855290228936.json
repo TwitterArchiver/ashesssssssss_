@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2113300855290228936",
+    "created_at": "2026-10-22T16:06:01.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:06:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113300855290228936"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Harukawaiiko/s…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/Harukawaiiko/status/2113292622215385111",
+          "start": 15,
+          "url": "https://t.co/ixjzurC4fL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113300855290228936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113292622215385111",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "怎么没个男的在我被窝里陪我睡 https://t.co/ixjzurC4fL"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2113300855290228936",
+        "created_at": "2026-10-22T16:06:01.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113300855290228936"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Harukawaiiko/s…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/Harukawaiiko/status/2113292622215385111",
+              "start": 15,
+              "url": "https://t.co/ixjzurC4fL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113300855290228936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113292622215385111",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "怎么没个男的在我被窝里陪我睡 https://t.co/ixjzurC4fL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1819726141864964096",
+        "conversation_id": "2113292622215385111",
+        "created_at": "2026-10-22T15:33:18.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113292622215385111"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zau74359882867…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/zau743598828677/status/2113282177689665932",
+              "start": 16,
+              "url": "https://t.co/86mFP8LuYQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113292622215385111",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113282177689665932",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "怎么没个男的在我被窝里陪我睡？ https://t.co/86mFP8LuYQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2113300855290228936",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 210,
+          "like_count": 6325,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 922
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-03T13:25:06.000Z",
+        "description": "僕はいいこなの？ he/they🏳️‍🌈 中文/Eng/日本語勉強中 正在退出drug abuse\nsub @Harukawaruiko\n📷@Barbital_Hiball",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 54,
+                "username": "Harukawaruiko"
+              },
+              {
+                "end": 86,
+                "start": 70,
+                "username": "Barbital_Hiball"
+              }
+            ]
+          }
+        },
+        "id": "1819726141864964096",
+        "is_identity_verified": false,
+        "location": " 青森県、黒石",
+        "most_recent_tweet_id": "2113300136634073131",
+        "name": "葉瑠歌",
+        "pinned_tweet_id": "2110649988183454041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819726141864964096/1781188539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003412040296407040/iZnA93pW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 633,
+          "like_count": 3345,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 1931
+        },
+        "url": "",
+        "username": "Harukawaiiko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

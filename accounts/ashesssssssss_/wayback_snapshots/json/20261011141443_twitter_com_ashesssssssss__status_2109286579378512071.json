@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2108953689809723655",
+    "created_at": "2026-10-11T14:14:43.000Z",
+    "display_text_range": [
+      26,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T15:14:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109286579378512071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1604387312863150080",
+          "start": 0,
+          "username": "sao_Y_yang163"
+        },
+        {
+          "end": 25,
+          "id": "1782410129012670464",
+          "start": 15,
+          "username": "ANDEL0426"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109286579378512071",
+    "in_reply_to_user_id": "1604387312863150080",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109236911797895674",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sao_Y_yang163 @ANDEL0426 🈶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2108953689809723655",
+        "created_at": "2026-10-11T14:14:43.000Z",
+        "display_text_range": [
+          26,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:14:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109286579378512071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1604387312863150080",
+              "start": 0,
+              "username": "sao_Y_yang163"
+            },
+            {
+              "end": 25,
+              "id": "1782410129012670464",
+              "start": 15,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109286579378512071",
+        "in_reply_to_user_id": "1604387312863150080",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109236911797895674",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sao_Y_yang163 @ANDEL0426 🈶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1604387312863150080",
+        "conversation_id": "2108953689809723655",
+        "created_at": "2026-10-11T10:57:22.000Z",
+        "display_text_range": [
+          27,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T11:57:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109236911797895674"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            },
+            {
+              "end": 26,
+              "id": "1782410129012670464",
+              "start": 16,
+              "username": "ANDEL0426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109236911797895674",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109157865449812281",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ @ANDEL0426 您好，请问平时有磕💊吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2109286579378512071",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089987931306131456/w8RjakEN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 187,
+          "like_count": 4871,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 694
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-18T08:05:30.000Z",
+        "description": "日本語/英語を勉強しています｜Welcome to DM me｜大一｜小0南梁｜168 55骗人是小狗｜泛性恋｜喜欢做自己的特别的人｜不混圈子｜玉玉｜喜欢音乐 电脑 语言 欢迎dd我",
+        "id": "1604387312863150080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109237272113733920",
+        "name": "呀喲YaYo",
+        "pinned_tweet_id": "2096686845908463941",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604387312863150080/1784217981",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077785823341334528/Sbv78u2D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 162,
+          "like_count": 4041,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 854
+        },
+        "url": "",
+        "username": "sao_Y_yang163",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-22T14:04:35.000Z",
+        "description": "10.4.14｜烟蛆｜互fo｜ftx？？？｜烂人\n自拍都是高p和本人线下无联系\n亲人@PoisonN8964\n@yaniko3301",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "PoisonN8964"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "yaniko3301"
+              }
+            ]
+          }
+        },
+        "id": "1782410129012670464",
+        "is_identity_verified": false,
+        "location": "烟灰缸",
+        "most_recent_tweet_id": "2109272559422460107",
+        "name": "A(*^^*)D",
+        "pinned_tweet_id": "2102362102161965105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782410129012670464/1783734915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105853033703968768/G04YkGYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1655,
+          "following_count": 844,
+          "like_count": 5122,
+          "listed_count": 1,
+          "media_count": 246,
+          "tweet_count": 2654
+        },
+        "url": "",
+        "username": "ANDEL0426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

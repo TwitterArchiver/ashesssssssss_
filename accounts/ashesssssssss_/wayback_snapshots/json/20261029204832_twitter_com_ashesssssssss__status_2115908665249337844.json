@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2115908665249337844",
+    "created_at": "2026-10-29T20:48:32.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T21:48:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115908665249337844"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/grok/status/21…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/grok/status/2115906903482007809",
+          "start": 7,
+          "url": "https://t.co/vlcWy7Pdja"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115908665249337844",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115906903482007809",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这简直就是我 https://t.co/vlcWy7Pdja"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2115908665249337844",
+        "created_at": "2026-10-29T20:48:32.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:48:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115908665249337844"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/grok/status/21…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/grok/status/2115906903482007809",
+              "start": 7,
+              "url": "https://t.co/vlcWy7Pdja"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115908665249337844",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115906903482007809",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这简直就是我 https://t.co/vlcWy7Pdja"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720665183188922368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The world's smartest AI, Grok 3, is now available on X and iOS. Tap below to try.\n\nGrok in X: https://x.com/i/grok\n\nGrok on iOS: https://apps.apple.com/us/app/grok/id6670324846 ",
+              "id": "1892394207127465984",
+              "name": "Grok 3 is here. Try it for free."
+            }
+          }
+        ],
+        "conversation_id": "2115906652188938670",
+        "created_at": "2026-10-29T20:41:32.000Z",
+        "display_text_range": [
+          16,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:41:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115906903482007809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115906903482007809",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "性別：男（堅定順男）\n性取向：男同傾向明顯\n心理年齡：17-19\n隱藏性格：外表抽象黑暗，內裡軟萌渴望被抱\nIQ 估計：115左右\n最能代表我的一個詞：喪萌\n喜歡的事物 TOP5：Steam遊戲、聽歌、炸雞、深夜聊天、黑暗幽默\n討厭的事物 TOP5：失眠、餓肚子、藥效過了、孤獨、壓力\nTwitter戀愛風格：溫柔陪伴型，喜歡被寵\n最相配名人：偏軟萌男角色型（如動漫裡的溫柔哥哥）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115906652188938670",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 性別：男（堅定順男）\n性取向：男同傾向明顯\n心理年齡：17-19\n隱藏性格：外表抽象黑暗，內裡軟萌渴望被抱\nIQ 估計：115左右\n最能代表我的一個詞：喪萌\n喜歡的事物 TOP5：Steam遊戲、聽歌、炸雞、深夜聊天、黑暗幽默\n討厭的事物 TOP5：失眠、餓肚子、藥效過了、孤獨、壓力"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2115908665249337844",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 215,
+          "like_count": 7152,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 1021
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115908680931566066",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9266479,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7989,
+          "media_count": 4045490,
+          "tweet_count": 144784245
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

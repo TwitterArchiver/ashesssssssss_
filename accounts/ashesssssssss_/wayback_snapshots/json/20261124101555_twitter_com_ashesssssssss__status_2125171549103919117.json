@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2125029596982841767",
+    "created_at": "2026-11-24T10:15:55.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T11:15:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125171549103919117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2107526195319652352",
+          "start": 0,
+          "username": "huasuwk8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125171549103919117",
+    "in_reply_to_user_id": "2107526195319652352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125029596982841767",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huasuwk8964 我也要"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2125029596982841767",
+        "created_at": "2026-11-24T10:15:55.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T11:15:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125171549103919117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2107526195319652352",
+              "start": 0,
+              "username": "huasuwk8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125171549103919117",
+        "in_reply_to_user_id": "2107526195319652352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125029596982841767",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huasuwk8964 我也要"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107526195319652352",
+        "conversation_id": "2125029596982841767",
+        "created_at": "2026-11-24T00:51:51.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T01:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125029596982841767"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125029596982841767",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 253,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有人能抱抱我，好冷啊……怎么那么冷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2125171549103919117",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 279,
+          "like_count": 9964,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 1481
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T17:41:16.000Z",
+        "description": "潮水升上云幕弥漫人间的相遇，哪怕注定不会圆满也要继续。\n赛博日记本/思考分析/base金融/国际政治/量化统计/宏观经济/计划赛博乞讨，喜欢可以赞助我学术研究吃饭喵",
+        "id": "2107526195319652352",
+        "is_identity_verified": false,
+        "location": "虚幻天国",
+        "most_recent_tweet_id": "2125167045516103864",
+        "name": "huasu",
+        "pinned_tweet_id": "2124459388308177049",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107526195319652352/1794551460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121128556285861888/XaOEM1Mk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 186,
+          "like_count": 1550,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 619
+        },
+        "url": "",
+        "username": "huasuwk8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

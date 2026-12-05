@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2118461218612732260",
+    "created_at": "2026-11-05T21:51:28.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T22:51:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118461218612732260"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Yuki1161_pcpy/…",
+          "end": 103,
+          "expanded_url": "https://twitter.com/Yuki1161_pcpy/status/2118335734545530939",
+          "start": 80,
+          "url": "https://t.co/ZgXuCW6xFw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118461218612732260",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118335734545530939",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你要知道一个超级被动的人屈尊主动骚扰你，至少说明他嗑了不少，如果他说了很多迷惑的话，说明他达到了危险剂量，如果他没有理会你的回复，说明可能已经坦坦荡荡见春风了 https://t.co/ZgXuCW6xFw"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2118461218612732260",
+        "created_at": "2026-11-05T21:51:28.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T22:51:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118461218612732260"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Yuki1161_pcpy/…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/Yuki1161_pcpy/status/2118335734545530939",
+              "start": 80,
+              "url": "https://t.co/ZgXuCW6xFw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118461218612732260",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118335734545530939",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你要知道一个超级被动的人屈尊主动骚扰你，至少说明他嗑了不少，如果他说了很多迷惑的话，说明他达到了危险剂量，如果他没有理会你的回复，说明可能已经坦坦荡荡见春风了 https://t.co/ZgXuCW6xFw"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114973531176112128",
+        "conversation_id": "2118335734545530939",
+        "created_at": "2026-11-05T13:32:50.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:32:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118335734545530939"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pharisunamu/st…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/pharisunamu/status/2118104396794146919",
+              "start": 80,
+              "url": "https://t.co/WZKuxoYu5f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118335734545530939",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 739,
+          "like_count": 15,
+          "quote_count": 5,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118104396794146919",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你要知道一个超级被动的人屈尊主动骚扰你，至少说明他嗑了不少，如果他说了很多迷惑的话，说明他达到了危险剂量，如果他没有理会你的回复，说明可能已经坦坦荡荡见春风了 https://t.co/WZKuxoYu5f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2118461218612732260",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 238,
+          "like_count": 7936,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 1168
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/爱人 @Cecey33",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2118335941119279379",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1793828863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114974933390622720/6_UMDm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 83,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

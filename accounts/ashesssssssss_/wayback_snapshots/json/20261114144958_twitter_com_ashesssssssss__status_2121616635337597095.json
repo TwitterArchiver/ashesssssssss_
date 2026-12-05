@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2121616635337597095",
+    "created_at": "2026-11-14T14:49:58.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T15:49:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121616635337597095"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lei__doro/stat…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/lei__doro/status/2121528563463770374",
+          "start": 10,
+          "url": "https://t.co/a04ECc48QY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121616635337597095",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121528563463770374",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我本来打算长这样的 https://t.co/a04ECc48QY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8000,
+        "height": 720,
+        "media_key": "13_2121459009052172288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121459009052172288/img/REWso-s6nEBNyKjz.jpg",
+        "public_metrics": {
+          "view_count": 23767
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121459009052172288/vid/avc1/384x270/1jufoWgxu8LokaZJ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121459009052172288/vid/avc1/512x360/yUCNuwDhk45twAGS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121459009052172288/vid/avc1/1026x720/G1LMTIIUAEYHexty.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121459009052172288/pl/EEvu8ALjY9cr49bK.m3u8"
+          }
+        ],
+        "width": 1026
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2121616635337597095",
+        "created_at": "2026-11-14T14:49:58.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:49:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121616635337597095"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lei__doro/stat…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/lei__doro/status/2121528563463770374",
+              "start": 10,
+              "url": "https://t.co/a04ECc48QY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121616635337597095",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121528563463770374",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我本来打算长这样的 https://t.co/a04ECc48QY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121459009052172288"
+          ]
+        },
+        "author_id": "1904638630880305154",
+        "conversation_id": "2121528563463770374",
+        "created_at": "2026-11-14T09:00:00.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T10:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121528563463770374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FhTXX0IF7u",
+              "end": 26,
+              "expanded_url": "https://x.com/lei__doro/status/2121528563463770374/video/1",
+              "media_key": "13_2121459009052172288",
+              "start": 3,
+              "url": "https://t.co/FhTXX0IF7u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121528563463770374",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2121459009052172288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 588,
+          "impression_count": 65790,
+          "like_count": 6224,
+          "quote_count": 46,
+          "reply_count": 30,
+          "retweet_count": 244
+        },
+        "reply_settings": "everyone",
+        "text": "まぶ https://t.co/FhTXX0IF7u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2121616635337597095",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121248536943788032/KOi4Vrsi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 256,
+          "like_count": 8904,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 1328
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T20:56:59.000Z",
+        "description": "@Doro__info #拝啓冷様 \n3/9渋谷REX1周年ワンマンLive\n【重要Live固定↓】",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 17,
+                "start": 12,
+                "tag": "拝啓冷様"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "Doro__info"
+              }
+            ]
+          }
+        },
+        "id": "1904638630880305154",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121528563463770374",
+        "name": "黒鴉 冷",
+        "pinned_tweet_id": "2120972952481214975",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071206294644727808/8B-pXQ6E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5069,
+          "following_count": 51,
+          "like_count": 2195,
+          "listed_count": 30,
+          "media_count": 305,
+          "tweet_count": 1563
+        },
+        "url": "",
+        "username": "lei__doro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

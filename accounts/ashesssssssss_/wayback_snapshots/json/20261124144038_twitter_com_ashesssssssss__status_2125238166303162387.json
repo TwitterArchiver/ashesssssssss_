@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2125238166303162387",
+    "created_at": "2026-11-24T14:40:38.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:40:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125238166303162387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3013093352",
+          "start": 3,
+          "username": "yuda5_8964"
+        },
+        {
+          "end": 31,
+          "id": "1908794052973084672",
+          "start": 16,
+          "username": "ashesssssssss_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125238166303162387",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125237849507471726",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuda5_8964: @ashesssssssss_ 你个淫荡的骚男婊🥵🫦🫦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2125238166303162387",
+        "created_at": "2026-11-24T14:40:38.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:40:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125238166303162387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3013093352",
+              "start": 3,
+              "username": "yuda5_8964"
+            },
+            {
+              "end": 31,
+              "id": "1908794052973084672",
+              "start": 16,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125238166303162387",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125237849507471726",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuda5_8964: @ashesssssssss_ 你个淫荡的骚男婊🥵🫦🫦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3013093352",
+        "conversation_id": "2125235403586490785",
+        "created_at": "2026-11-24T14:39:22.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:39:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125237849507471726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125237849507471726",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125235403586490785",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 你个淫荡的骚男婊🥵🫦🫦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2125238166303162387",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 280,
+          "like_count": 9988,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1487
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7KU3H"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "离你-1距离",
+        "most_recent_tweet_id": "2125237925206184016",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 379,
+          "like_count": 14997,
+          "listed_count": 1,
+          "media_count": 149,
+          "tweet_count": 2045
+        },
+        "url": "https://t.co/yymNQ7KU3H",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

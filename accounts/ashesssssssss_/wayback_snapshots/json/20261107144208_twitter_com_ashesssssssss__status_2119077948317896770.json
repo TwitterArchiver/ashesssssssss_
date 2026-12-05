@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2118857830375817442",
+    "created_at": "2026-11-07T14:42:08.000Z",
+    "display_text_range": [
+      44,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T15:42:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119077948317896770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2096315280783982593",
+          "start": 0,
+          "username": "angel_kawaiinn"
+        },
+        {
+          "end": 32,
+          "id": "1732763258325762048",
+          "start": 16,
+          "username": "AmeAsukaLangley"
+        },
+        {
+          "end": 43,
+          "id": "3013093352",
+          "start": 33,
+          "username": "yuda5_896"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119077948317896770",
+    "in_reply_to_user_id": "2096315280783982593",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118917068817059926",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@angel_kawaiinn @AmeAsukaLangley @yuda5_896 啊那个那个那个那个那个那个那个那个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2118857830375817442",
+        "created_at": "2026-11-07T14:42:08.000Z",
+        "display_text_range": [
+          44,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:42:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119077948317896770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2096315280783982593",
+              "start": 0,
+              "username": "angel_kawaiinn"
+            },
+            {
+              "end": 32,
+              "id": "1732763258325762048",
+              "start": 16,
+              "username": "AmeAsukaLangley"
+            },
+            {
+              "end": 43,
+              "id": "3013093352",
+              "start": 33,
+              "username": "yuda5_896"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119077948317896770",
+        "in_reply_to_user_id": "2096315280783982593",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118917068817059926",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@angel_kawaiinn @AmeAsukaLangley @yuda5_896 啊那个那个那个那个那个那个那个那个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096315280783982593",
+        "conversation_id": "2118857830375817442",
+        "created_at": "2026-11-07T04:02:51.000Z",
+        "display_text_range": [
+          44,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118917068817059926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            },
+            {
+              "end": 32,
+              "id": "1732763258325762048",
+              "start": 16,
+              "username": "AmeAsukaLangley"
+            },
+            {
+              "end": 43,
+              "id": "3013093352",
+              "start": 33,
+              "username": "yuda5_896"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118917068817059926",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118912604802290031",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ @AmeAsukaLangley @yuda5_896 那个那个好吃的包子。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2119077948317896770",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 243,
+          "like_count": 8134,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1220
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-05T19:12:13.000Z",
+        "description": "LGBTQ+友好🕊️\n我是凄凄／77／七七\n💛🤍💜🖤／🩷💛🩵\n不喜欢我就划走，没有义务迎合你:)\n可以找我扩v或者qq呀OuO\n私信我就可以惹\n喜欢可爱的人欢迎扩列互fo喵",
+        "id": "2096315280783982593",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119076268180435360",
+        "name": "凄凄惨惨戚戚",
+        "pinned_tweet_id": "2118942283324444916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096315280783982593/1793823224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119072985869103104/fEljKj5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 100,
+          "like_count": 4399,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 543
+        },
+        "url": "",
+        "username": "angel_kawaiinn",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2119072497689862447",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 425,
+          "like_count": 42983,
+          "listed_count": 0,
+          "media_count": 186,
+          "tweet_count": 3836
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "似掉的大号@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 5,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda21436",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda21436",
+                "start": 0,
+                "url": "https://t.co/70e7q9jEYf"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "马斯克家",
+        "most_recent_tweet_id": "2119035669821661586",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2116078788098265209",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 230,
+          "like_count": 3601,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 1493
+        },
+        "url": "https://t.co/70e7q9jEYf",
+        "username": "yuda5_896",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

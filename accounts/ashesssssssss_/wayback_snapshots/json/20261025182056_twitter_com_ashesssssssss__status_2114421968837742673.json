@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2114421968837742673",
+    "created_at": "2026-10-25T18:20:56.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T19:20:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114421968837742673"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Antares04_64/s…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/Antares04_64/status/2114407776512573549",
+          "start": 3,
+          "url": "https://t.co/mqxIr0m16C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114421968837742673",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114407776512573549",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "😨😨 https://t.co/mqxIr0m16C"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2114407757361401856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfipxfbUAAFC5Z.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2114407769248043009",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfiqdxbEAEeUaw.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2114421968837742673",
+        "created_at": "2026-10-25T18:20:56.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114421968837742673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Antares04_64/s…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/Antares04_64/status/2114407776512573549",
+              "start": 3,
+              "url": "https://t.co/mqxIr0m16C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114421968837742673",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114407776512573549",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😨😨 https://t.co/mqxIr0m16C"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114407757361401856",
+            "3_2114407769248043009"
+          ]
+        },
+        "author_id": "2066629255577182208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2114407776512573549",
+        "created_at": "2026-10-25T17:24:32.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T18:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114407776512573549"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s0dtPxMIlN",
+              "end": 48,
+              "expanded_url": "https://x.com/Antares04_64/status/2114407776512573549/photo/1",
+              "media_key": "3_2114407757361401856",
+              "start": 25,
+              "url": "https://t.co/s0dtPxMIlN"
+            },
+            {
+              "display_url": "pic.x.com/s0dtPxMIlN",
+              "end": 48,
+              "expanded_url": "https://x.com/Antares04_64/status/2114407776512573549/photo/1",
+              "media_key": "3_2114407769248043009",
+              "start": 25,
+              "url": "https://t.co/s0dtPxMIlN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114407776512573549",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114407757361401856"
+          },
+          {
+            "media_key": "3_2114407769248043009"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "各位，来世再会…\n(我还不想死，但别无选择了…) https://t.co/s0dtPxMIlN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2114421968837742673",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 216,
+          "like_count": 6832,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 974
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T21:10:54.000Z",
+        "description": "来世再会",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "valence.top/ask/guw8bfpfa",
+                "end": 23,
+                "expanded_url": "https://valence.top/ask/guw8bfpfa",
+                "start": 0,
+                "url": "https://t.co/fQaT7HG38u"
+              }
+            ]
+          }
+        },
+        "id": "2066629255577182208",
+        "is_identity_verified": false,
+        "location": "＃心宿二",
+        "most_recent_tweet_id": "2114189721543102591",
+        "name": "煜",
+        "pinned_tweet_id": "2113162729322426660",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066629255577182208/1790380516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066633487910866944/1KdcHk1w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162,
+          "following_count": 67,
+          "like_count": 1205,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 624
+        },
+        "url": "https://t.co/fQaT7HG38u",
+        "username": "Antares04_64",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2118023622862483643",
+    "created_at": "2026-11-04T19:04:45.000Z",
+    "display_text_range": [
+      19,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T20:04:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118056875988316648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1721378855976615936",
+          "start": 0,
+          "username": "uu_lovezzz"
+        },
+        {
+          "end": 18,
+          "id": "2074188988391522304",
+          "start": 12,
+          "username": "qrdpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118056875988316648",
+    "in_reply_to_user_id": "1721378855976615936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118042631104332215",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uu_lovezzz @qrdpo 吃钡盐吧，现在亚硝酸钠需要化学资质几乎买不到了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2118023622862483643",
+        "created_at": "2026-11-04T19:04:45.000Z",
+        "display_text_range": [
+          19,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T20:04:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118056875988316648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1721378855976615936",
+              "start": 0,
+              "username": "uu_lovezzz"
+            },
+            {
+              "end": 18,
+              "id": "2074188988391522304",
+              "start": 12,
+              "username": "qrdpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118056875988316648",
+        "in_reply_to_user_id": "1721378855976615936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118042631104332215",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uu_lovezzz @qrdpo 吃钡盐吧，现在亚硝酸钠需要化学资质几乎买不到了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721378855976615936",
+        "conversation_id": "2118023622862483643",
+        "created_at": "2026-11-04T18:08:09.000Z",
+        "display_text_range": [
+          7,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T19:08:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118042631104332215"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2074188988391522304",
+              "start": 0,
+              "username": "qrdpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118042631104332215",
+        "in_reply_to_user_id": "2074188988391522304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118023622862483643",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qrdpo 我想要购买链接。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2118056875988316648",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 197,
+          "following_count": 235,
+          "like_count": 7796,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 1146
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-06T04:08:03.000Z",
+        "description": "",
+        "id": "1721378855976615936",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2118054065477415044",
+        "name": "澪ちゃん、",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116172103192072192/WBhnjzp6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 25,
+          "like_count": 749,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 89
+        },
+        "url": "",
+        "username": "uu_lovezzz",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T17:52:18.000Z",
+        "description": "混吃等死，希望世界和平，或者世界毀滅",
+        "id": "2074188988391522304",
+        "is_identity_verified": false,
+        "location": "school",
+        "most_recent_tweet_id": "2118023622862483643",
+        "name": "憂鬱なクラゲ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074188988391522304/1783361280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074193475424444416/WJQW1Obt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 485,
+          "like_count": 19438,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 1907
+        },
+        "url": "",
+        "username": "qrdpo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

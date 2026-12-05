@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107180449865076736"
+      ]
+    },
+    "author_id": "1908794052973084672",
+    "conversation_id": "2107180456148181264",
+    "created_at": "2026-10-05T18:45:44.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T19:45:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107180456148181264"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vnjP8N6Xma",
+          "end": 23,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2107180456148181264/photo/1",
+          "media_key": "3_2107180449865076736",
+          "start": 0,
+          "url": "https://t.co/vnjP8N6Xma"
+        },
+        {
+          "display_url": "x.com/batlakers/stat…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/batlakers/status/2106869030824923349",
+          "start": 24,
+          "url": "https://t.co/ecAcOofuqC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107180456148181264",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2107180449865076736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106869030824923349",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/vnjP8N6Xma https://t.co/ecAcOofuqC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 871,
+        "media_key": "3_2107180449865076736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT41dG_bEAA0-ed.jpg",
+        "width": 968
+      },
+      {
+        "duration_ms": 17700,
+        "height": 720,
+        "media_key": "13_2106868988001013760",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106868988001013760/img/fMG_UpnCrXOrTKUz.jpg",
+        "public_metrics": {
+          "view_count": 495245
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106868988001013760/vid/avc1/320x320/7WoQ5pTMhRrXIotS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106868988001013760/vid/avc1/540x540/50B41woCNHYdUxcq.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106868988001013760/vid/avc1/720x720/ANQMohl5o09allkV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106868988001013760/pl/6UuCw_dwFN7DP4Hk.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107180449865076736"
+          ]
+        },
+        "author_id": "1908794052973084672",
+        "conversation_id": "2107180456148181264",
+        "created_at": "2026-10-05T18:45:44.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T19:45:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107180456148181264"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vnjP8N6Xma",
+              "end": 23,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2107180456148181264/photo/1",
+              "media_key": "3_2107180449865076736",
+              "start": 0,
+              "url": "https://t.co/vnjP8N6Xma"
+            },
+            {
+              "display_url": "x.com/batlakers/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/batlakers/status/2106869030824923349",
+              "start": 24,
+              "url": "https://t.co/ecAcOofuqC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107180456148181264",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2107180449865076736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106869030824923349",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/vnjP8N6Xma https://t.co/ecAcOofuqC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106868988001013760"
+          ]
+        },
+        "author_id": "1904251172187467776",
+        "conversation_id": "2106869030824923349",
+        "created_at": "2026-10-04T22:08:15.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T23:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106869030824923349"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3T2ZFnx3ZK",
+              "end": 92,
+              "expanded_url": "https://x.com/batlakers/status/2106869030824923349/video/1",
+              "media_key": "13_2106868988001013760",
+              "start": 69,
+              "url": "https://t.co/3T2ZFnx3ZK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106869030824923349",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2106868988001013760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1602,
+          "impression_count": 727658,
+          "like_count": 43277,
+          "quote_count": 429,
+          "reply_count": 243,
+          "retweet_count": 7639
+        },
+        "reply_settings": "everyone",
+        "text": "CAMARADA XIN JIPING\nINTERVENHA AGORA\nNÃO SOMOS SOBERANOS NUNCA FOMOS https://t.co/3T2ZFnx3ZK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n\"他们相信天堂是有的，可以实现的，但在现世界与那天堂的中间隔着一座海，一座血污海。人类泅得过这血海，才能登彼岸——他们决定先实现那血海。\"",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2107180456148181264",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089987931306131456/w8RjakEN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 173,
+          "like_count": 4245,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 628
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-24T19:17:21.000Z",
+        "description": "🚨 ALERTA DE IRONIA E MITADAS 🚨 LINHA DE FRENTE DA TJL. @Flamengo, @Lakers, @RealMadrid,\npor favor não me leve a sério\nacervo cameron carr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 55,
+                "username": "Flamengo"
+              },
+              {
+                "end": 73,
+                "start": 66,
+                "username": "Lakers"
+              },
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RealMadrid"
+              }
+            ]
+          }
+        },
+        "id": "1904251172187467776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107147487035461736",
+        "name": "Camarada Batlakers",
+        "pinned_tweet_id": "1983175772740448726",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904251172187467776/1756842033",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078094511394193408/g7Qmjstu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1337,
+          "following_count": 1133,
+          "like_count": 15571,
+          "listed_count": 4,
+          "media_count": 1639,
+          "tweet_count": 5136
+        },
+        "url": "",
+        "username": "batlakers",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

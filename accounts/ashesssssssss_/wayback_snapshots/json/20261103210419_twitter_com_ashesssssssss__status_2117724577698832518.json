@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2117680649603875006",
+    "created_at": "2026-11-03T21:04:19.000Z",
+    "display_text_range": [
+      16,
+      150
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T22:04:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117724577698832518"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1959297487098757120",
+          "start": 0,
+          "username": "phi_nghia47625"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117724577698832518",
+    "in_reply_to_user_id": "1959297487098757120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117680649603875006",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@phi_nghia47625 命苦不能怪政府，点背不能怪社会，别难过，也别抱怨了。希望你能调整好自己的情绪，把眼光放长远一点，把格局打开一点。要知道，我们中国人早就站起来了！如今中国，航空母舰驰骋大洋，核潜艇潜航深海，歼-20翱翔蓝天，东风导弹守护山河，北斗卫星覆盖全球，空间站遨游太空，高铁纵横祖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2117680649603875006",
+        "created_at": "2026-11-03T21:04:19.000Z",
+        "display_text_range": [
+          16,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T22:04:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117724577698832518"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1959297487098757120",
+              "start": 0,
+              "username": "phi_nghia47625"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117724577698832518",
+        "in_reply_to_user_id": "1959297487098757120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117680649603875006",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@phi_nghia47625 命苦不能怪政府，点背不能怪社会，别难过，也别抱怨了。希望你能调整好自己的情绪，把眼光放长远一点，把格局打开一点。要知道，我们中国人早就站起来了！如今中国，航空母舰驰骋大洋，核潜艇潜航深海，歼-20翱翔蓝天，东风导弹守护山河，北斗卫星覆盖全球，空间站遨游太空，高铁纵横祖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1959297487098757120",
+        "conversation_id": "2117680649603875006",
+        "created_at": "2026-11-03T18:09:46.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:09:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117680649603875006"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117680649603875006",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 559,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "请选择你的策略\n1.围魏救赵:美国不是更坏？\n2.避实就虚:如果你觉得有问题你就去改善，而不是抱怨\n3.刻舟求剑：我怎么没遇到过？\n4.指鹿为马:这是境外势力带节奏\n5.仙人指路：那你怎么还不润\n6.坐而论道:自己不努力只会在网上抱怨\n7.终极大招：250退籍费给不起吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2117724577698832518",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 197,
+          "following_count": 233,
+          "like_count": 7642,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1131
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-23T16:51:55.000Z",
+        "description": "中华人民共和国前总书记",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.people.com",
+                "end": 23,
+                "expanded_url": "http://t.people.com",
+                "start": 0,
+                "url": "https://t.co/zCeB5chIsK"
+              }
+            ]
+          }
+        },
+        "id": "1959297487098757120",
+        "is_identity_verified": false,
+        "location": "北京市 玉泉山领导人住所",
+        "most_recent_tweet_id": "2117681123203666048",
+        "name": "胡锦涛",
+        "pinned_tweet_id": "2103845597190996067",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959297487098757120/1790736860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103224063732727808/78H9CrF0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2274,
+          "following_count": 104,
+          "like_count": 469,
+          "listed_count": 2,
+          "media_count": 40,
+          "tweet_count": 1089
+        },
+        "url": "https://t.co/zCeB5chIsK",
+        "username": "phi_nghia47625",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

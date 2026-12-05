@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2122937630908195025",
+    "created_at": "2026-11-18T06:19:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:19:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122937630908195025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2094988854272929802",
+          "start": 3,
+          "username": "bonhtaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122937630908195025",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122877680307544528",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bonhtaa: Necesito tener a un pchan en mi vida que me ame, que me de atención, que me de TODAS SUS CUENTAS, QUE NO ME MIENTA, QUE ME AGU…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 372,
+        "media_key": "16_2122877669414985729",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXX5_isW4AEDu_t.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXX5_isW4AEDu_t.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2122937630908195025",
+        "created_at": "2026-11-18T06:19:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:19:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122937630908195025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2094988854272929802",
+              "start": 3,
+              "username": "bonhtaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122937630908195025",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122877680307544528",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bonhtaa: Necesito tener a un pchan en mi vida que me ame, que me de atención, que me de TODAS SUS CUENTAS, QUE NO ME MIENTA, QUE ME AGU…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122877669414985729"
+          ]
+        },
+        "author_id": "2094988854272929802",
+        "conversation_id": "2122877680307544528",
+        "created_at": "2026-11-18T02:20:54.000Z",
+        "display_text_range": [
+          0,
+          272
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:20:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122877680307544528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z4AHJhqotz",
+              "end": 296,
+              "expanded_url": "https://x.com/bonhtaa/status/2122877680307544528/photo/1",
+              "media_key": "16_2122877669414985729",
+              "start": 273,
+              "url": "https://t.co/Z4AHJhqotz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122877680307544528",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2122877669414985729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 1955,
+          "like_count": 179,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "Necesito tener a un pchan en mi vida que me ame, que me de atención, que me de TODAS SUS CUENTAS, QUE NO ME MIENTA, QUE ME AGUANTE MIS ATAQUES DE LOCURA, QUE ESTE PARA MI, QUE ME SEA FIEL COMO SI FUERA SU DIOS Y QUE SEA HAGA LO IMPOSIBLE PARA QUE SEA EL ÁNGEL DE INTERNET. https://t.co/Z4AHJhqotz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2122937630908195025",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209,
+          "following_count": 260,
+          "like_count": 9161,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 1349
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-02T03:21:31.000Z",
+        "description": "­ ­­­­­­                       .｡°(°¯᷄◠¯᷅°)°｡ I need nanai \n#jirai          me odian lokoo",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 66,
+                "start": 60,
+                "tag": "jirai"
+              }
+            ]
+          }
+        },
+        "id": "2094988854272929802",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122904700198572504",
+        "name": "╥﹏╥",
+        "pinned_tweet_id": "2118429268161994951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094988854272929802/1791742253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113109985211166720/5hoCIe6v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 136,
+          "like_count": 633,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 329
+        },
+        "url": "",
+        "username": "bonhtaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

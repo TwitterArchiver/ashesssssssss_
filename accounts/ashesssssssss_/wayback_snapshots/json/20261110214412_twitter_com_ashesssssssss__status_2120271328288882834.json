@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120271290875744256",
+        "3_2120271303597043712",
+        "3_2120271313717825536",
+        "3_2120271322064523264"
+      ]
+    },
+    "author_id": "1908794052973084672",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120271328288882834",
+    "created_at": "2026-11-10T21:44:12.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T22:44:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120271328288882834"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/DWxhA2mKOQ",
+          "end": 37,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+          "media_key": "3_2120271290875744256",
+          "start": 14,
+          "url": "https://t.co/DWxhA2mKOQ"
+        },
+        {
+          "display_url": "pic.x.com/DWxhA2mKOQ",
+          "end": 37,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+          "media_key": "3_2120271303597043712",
+          "start": 14,
+          "url": "https://t.co/DWxhA2mKOQ"
+        },
+        {
+          "display_url": "pic.x.com/DWxhA2mKOQ",
+          "end": 37,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+          "media_key": "3_2120271313717825536",
+          "start": 14,
+          "url": "https://t.co/DWxhA2mKOQ"
+        },
+        {
+          "display_url": "pic.x.com/DWxhA2mKOQ",
+          "end": 37,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+          "media_key": "3_2120271322064523264",
+          "start": 14,
+          "url": "https://t.co/DWxhA2mKOQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120271328288882834",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120271290875744256"
+      },
+      {
+        "media_key": "3_2120271303597043712"
+      },
+      {
+        "media_key": "3_2120271313717825536"
+      },
+      {
+        "media_key": "3_2120271322064523264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你逃离了塔科夫，但是代价呢 https://t.co/DWxhA2mKOQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2120271290875744256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWy3gWAbkAAAyT5.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2120271303597043712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWy3hFZbMAAtyOJ.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2120271313717825536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWy3hrGaEAAY1vb.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1050,
+        "media_key": "3_2120271322064523264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWy3iKMakAA0jVq.jpg",
+        "width": 900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120271290875744256",
+            "3_2120271303597043712",
+            "3_2120271313717825536",
+            "3_2120271322064523264"
+          ]
+        },
+        "author_id": "1908794052973084672",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120271328288882834",
+        "created_at": "2026-11-10T21:44:12.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T22:44:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120271328288882834"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DWxhA2mKOQ",
+              "end": 37,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+              "media_key": "3_2120271290875744256",
+              "start": 14,
+              "url": "https://t.co/DWxhA2mKOQ"
+            },
+            {
+              "display_url": "pic.x.com/DWxhA2mKOQ",
+              "end": 37,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+              "media_key": "3_2120271303597043712",
+              "start": 14,
+              "url": "https://t.co/DWxhA2mKOQ"
+            },
+            {
+              "display_url": "pic.x.com/DWxhA2mKOQ",
+              "end": 37,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+              "media_key": "3_2120271313717825536",
+              "start": 14,
+              "url": "https://t.co/DWxhA2mKOQ"
+            },
+            {
+              "display_url": "pic.x.com/DWxhA2mKOQ",
+              "end": 37,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2120271328288882834/photo/1",
+              "media_key": "3_2120271322064523264",
+              "start": 14,
+              "url": "https://t.co/DWxhA2mKOQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120271328288882834",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120271290875744256"
+          },
+          {
+            "media_key": "3_2120271303597043712"
+          },
+          {
+            "media_key": "3_2120271313717825536"
+          },
+          {
+            "media_key": "3_2120271322064523264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你逃离了塔科夫，但是代价呢 https://t.co/DWxhA2mKOQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2120271328288882834",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 244,
+          "like_count": 8423,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 1279
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

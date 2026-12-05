@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2126872369310622108",
+    "created_at": "2026-11-29T16:14:11.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:14:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127073647575859351"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2107526195319652352",
+          "start": 0,
+          "username": "huasuwk1068964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127073647575859351",
+    "in_reply_to_user_id": "2107526195319652352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126872369310622108",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huasuwk1068964 可怕。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2126872369310622108",
+        "created_at": "2026-11-29T16:14:11.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:14:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127073647575859351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2107526195319652352",
+              "start": 0,
+              "username": "huasuwk1068964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127073647575859351",
+        "in_reply_to_user_id": "2107526195319652352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126872369310622108",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huasuwk1068964 可怕。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107526195319652352",
+        "conversation_id": "2126872369310622108",
+        "created_at": "2026-11-29T02:54:22.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:54:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126872369310622108"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126872369310622108",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 414,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我把我导师的qq删了微信不回这样是不是就可以不用见到他了，他真的好可怕和我说周二又来找我做我好害怕我好疼啊我害怕"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2127073647575859351",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 300,
+          "like_count": 10427,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1583
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T17:41:16.000Z",
+        "description": "潮水升上云幕弥漫人间的相遇，哪怕注定不会圆满也要继续。\n赛博日记本/思考分析/base金融/国际政治/量化统计/宏观经济/赛博乞讨中，喜欢可以赞助我学术研究吃饭喵（可能开新号，此号随时销号",
+        "id": "2107526195319652352",
+        "is_identity_verified": false,
+        "location": "虚幻天国",
+        "most_recent_tweet_id": "2127067553428316612",
+        "name": "苏华",
+        "pinned_tweet_id": "2124459388308177049",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107526195319652352/1794551460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121128556285861888/XaOEM1Mk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 147,
+          "following_count": 203,
+          "like_count": 2246,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 823
+        },
+        "url": "",
+        "username": "huasuwk1068964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

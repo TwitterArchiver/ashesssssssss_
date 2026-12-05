@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2127280494694019379",
+    "created_at": "2026-11-30T13:35:32.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:35:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127396110633488686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1935107832627761152",
+          "start": 0,
+          "username": "_WithoutPain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127396110633488686",
+    "in_reply_to_user_id": "1935107832627761152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127387952808710155",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_WithoutPain 猪咪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2127280494694019379",
+        "created_at": "2026-11-30T13:35:32.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127396110633488686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1935107832627761152",
+              "start": 0,
+              "username": "_WithoutPain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127396110633488686",
+        "in_reply_to_user_id": "1935107832627761152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127387952808710155",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_WithoutPain 猪咪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935107832627761152",
+        "conversation_id": "2127280494694019379",
+        "created_at": "2026-11-30T13:03:07.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:03:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127387952808710155"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127387952808710155",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127280494694019379",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 哎呀我磕了pr被骗到了好吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2127396110633488686",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243,
+          "following_count": 301,
+          "like_count": 10528,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1597
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T22:50:45.000Z",
+        "description": "=汣（じゆう）/ 自由\n173cm/48kg\n🏳️‍🌈 LGBTQ+ friendly\nOD💊  🚬 🍺\n心は無性別 / 心理无性别\nhttps://t.co/w5CbA6hNxi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pain12450",
+                "end": 90,
+                "expanded_url": "https://ngl.link/pain12450",
+                "start": 67,
+                "url": "https://t.co/w5CbA6hNxi"
+              }
+            ]
+          }
+        },
+        "id": "1935107832627761152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127387952808710155",
+        "name": "汣（じゆう）",
+        "pinned_tweet_id": "2112523225255252081",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935107832627761152/1781870997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106626202727538688/ZhwIjcnb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 337,
+          "following_count": 140,
+          "like_count": 4379,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1080
+        },
+        "url": "",
+        "username": "_WithoutPain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

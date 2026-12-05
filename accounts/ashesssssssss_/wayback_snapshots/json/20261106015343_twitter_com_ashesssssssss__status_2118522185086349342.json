@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2118522185086349342",
+    "created_at": "2026-11-06T01:53:43.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T02:53:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118522185086349342"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1787518045570908160",
+          "start": 3,
+          "username": "SendaiKaren"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118522185086349342",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118275940237414794",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SendaiKaren: 这里是小锡/锡 目前用来防炸号 不想失去大家😭所以我要疯狂进行一个关注"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2118522185086349342",
+        "created_at": "2026-11-06T01:53:43.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:53:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118522185086349342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1787518045570908160",
+              "start": 3,
+              "username": "SendaiKaren"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118522185086349342",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118275940237414794",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SendaiKaren: 这里是小锡/锡 目前用来防炸号 不想失去大家😭所以我要疯狂进行一个关注"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1787518045570908160",
+        "conversation_id": "2118275940237414794",
+        "created_at": "2026-11-05T09:35:14.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118275940237414794"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118275940237414794",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 91,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这里是小锡/锡 目前用来防炸号 不想失去大家😭所以我要疯狂进行一个关注"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2118522197564432633",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 239,
+          "like_count": 7950,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 1179
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-06T16:21:35.000Z",
+        "description": "小锡的防炸号  🔪/💊/负能量\n大号 @BBY16lab\n我们最后都会流着锡色…",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 19,
+                "username": "BBY16lab"
+              }
+            ]
+          }
+        },
+        "id": "1787518045570908160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118279506268213665",
+        "name": "館羽",
+        "pinned_tweet_id": "2118275940237414794",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1787518045570908160/1793871258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117896672521166848/fslkhRB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 73,
+          "like_count": 106,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 17
+        },
+        "url": "",
+        "username": "SendaiKaren",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

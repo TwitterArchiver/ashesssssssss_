@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2118408246612664481",
+    "created_at": "2026-11-05T18:20:58.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T19:20:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118408246612664481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1505522560384978944",
+          "start": 3,
+          "username": "olinsuwini"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118408246612664481",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118306108637135291",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @olinsuwini: 医生就是我想要开那种可以获得幸福的药"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2118408246612664481",
+        "created_at": "2026-11-05T18:20:58.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T19:20:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118408246612664481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1505522560384978944",
+              "start": 3,
+              "username": "olinsuwini"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118408246612664481",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118306108637135291",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @olinsuwini: 医生就是我想要开那种可以获得幸福的药"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1505522560384978944",
+        "conversation_id": "2118306108637135291",
+        "created_at": "2026-11-05T11:35:07.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:35:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118306108637135291"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118306108637135291",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2407,
+          "like_count": 99,
+          "quote_count": 3,
+          "reply_count": 18,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "医生就是我想要开那种可以获得幸福的药"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2118408246612664481",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 237,
+          "like_count": 7902,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 1160
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-20T12:32:25.000Z",
+        "description": "満たされないマックラ。\n\n提问箱在这里，欢迎提问哦↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/makkura",
+                "end": 23,
+                "expanded_url": "https://ngl.link/makkura",
+                "start": 0,
+                "url": "https://t.co/JM3zwlFios"
+              }
+            ]
+          }
+        },
+        "id": "1505522560384978944",
+        "is_identity_verified": false,
+        "location": "✨Universe✨",
+        "most_recent_tweet_id": "2118386488279023740",
+        "name": "Makkura",
+        "pinned_tweet_id": "2117205029438509069",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1505522560384978944/1792410617",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054977057608900608/_nnDw_2u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 567,
+          "like_count": 21791,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 1697
+        },
+        "url": "https://t.co/JM3zwlFios",
+        "username": "olinsuwini",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

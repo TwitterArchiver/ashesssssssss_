@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2122962616528388565",
+    "created_at": "2026-11-19T10:52:00.000Z",
+    "display_text_range": [
+      27,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T11:52:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123368689252929853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1604387312863150080",
+          "start": 0,
+          "username": "sao_Y_yang163"
+        },
+        {
+          "end": 26,
+          "id": "330572435",
+          "start": 15,
+          "username": "jikakineko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123368689252929853",
+    "in_reply_to_user_id": "1604387312863150080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123104660311679160",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sao_Y_yang163 @jikakineko 谢谢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2122962616528388565",
+        "created_at": "2026-11-19T10:52:00.000Z",
+        "display_text_range": [
+          27,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:52:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123368689252929853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1604387312863150080",
+              "start": 0,
+              "username": "sao_Y_yang163"
+            },
+            {
+              "end": 26,
+              "id": "330572435",
+              "start": 15,
+              "username": "jikakineko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123368689252929853",
+        "in_reply_to_user_id": "1604387312863150080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123104660311679160",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sao_Y_yang163 @jikakineko 谢谢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1604387312863150080",
+        "conversation_id": "2122962616528388565",
+        "created_at": "2026-11-18T17:22:51.000Z",
+        "display_text_range": [
+          28,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:22:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123104660311679160"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            },
+            {
+              "end": 27,
+              "id": "330572435",
+              "start": 16,
+              "username": "jikakineko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123104660311679160",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123010631032869174",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ @jikakineko 谢谢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2123368689252929853",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 268,
+          "like_count": 9316,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1376
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-18T08:05:30.000Z",
+        "description": "日本語/英語を勉強しています｜Welcome to DM me｜大一｜mtx｜168 55骗人是小狗｜喜欢做自己的特别的人｜不混圈子｜玉玉｜喜欢音乐 电脑 语言 欢迎dd我",
+        "id": "1604387312863150080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123108654341906646",
+        "name": "呀喲YaYo",
+        "pinned_tweet_id": "2115876281573363939",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604387312863150080/1784217981",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077785823341334528/Sbv78u2D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 175,
+          "like_count": 4937,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1025
+        },
+        "url": "",
+        "username": "sao_Y_yang163",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-07-06T20:36:20.000Z",
+        "description": "不要被命运找到。  \n無言フォロー失礼します🙇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/orangelijirou/…",
+                "end": 23,
+                "expanded_url": "http://ngl.link/orangelijirou/gas",
+                "start": 0,
+                "url": "https://t.co/K4DmRUiZk0"
+              }
+            ]
+          }
+        },
+        "id": "330572435",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123357033294701043",
+        "name": "橘色里脊肉",
+        "pinned_tweet_id": "2096405331815383245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/330572435/1793425709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119407730192531457/ysi445_d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 254,
+          "like_count": 18504,
+          "listed_count": 0,
+          "media_count": 159,
+          "tweet_count": 932
+        },
+        "url": "https://t.co/K4DmRUiZk0",
+        "username": "jikakineko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

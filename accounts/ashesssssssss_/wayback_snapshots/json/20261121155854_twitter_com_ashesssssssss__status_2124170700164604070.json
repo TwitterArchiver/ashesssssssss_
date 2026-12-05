@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2124169341021388891",
+    "created_at": "2026-11-21T15:58:54.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:58:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124170700164604070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1815451527164657665",
+          "start": 0,
+          "username": "Ziyo16590688987"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124170700164604070",
+    "in_reply_to_user_id": "1815451527164657665",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124169341021388891",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ziyo16590688987 好结局"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2124169341021388891",
+        "created_at": "2026-11-21T15:58:54.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:58:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124170700164604070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1815451527164657665",
+              "start": 0,
+              "username": "Ziyo16590688987"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124170700164604070",
+        "in_reply_to_user_id": "1815451527164657665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124169341021388891",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ziyo16590688987 好结局"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1815451527164657665",
+        "conversation_id": "2124169341021388891",
+        "created_at": "2026-11-21T15:53:30.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:53:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124169341021388891"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124169341021388891",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我草你吗这个死人ow给我中补进去一个到最后我杀的比四个队友加起来都多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2124170700164604070",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 222,
+          "following_count": 274,
+          "like_count": 9594,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1423
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-22T18:19:13.000Z",
+        "description": "点击输入文本\n09 170 47kg(大概是吧) infp \n我不知道自己有什么精神问题\n大概 可能 估计 也许 只是\n文盲版子悠下线又上线(逗逗你的上线也写下线)\n改这个上线下线好麻烦我还是不学别人了\n我是傻逼别骂我 至此简介已完",
+        "id": "1815451527164657665",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124170333028769839",
+        "name": "子悠",
+        "pinned_tweet_id": "2124104994576281629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1815451527164657665/1788983624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992964741141266432/Pw8F0OME_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 26,
+          "like_count": 1462,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 140
+        },
+        "url": "",
+        "username": "Ziyo16590688987",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

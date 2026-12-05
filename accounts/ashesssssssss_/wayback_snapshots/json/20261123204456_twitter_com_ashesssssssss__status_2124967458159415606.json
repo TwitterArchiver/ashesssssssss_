@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2124824741643182369",
+    "created_at": "2026-11-23T20:44:56.000Z",
+    "display_text_range": [
+      27,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T21:44:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124967458159415606"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2066629255577182208",
+          "start": 0,
+          "username": "Antares04_64"
+        },
+        {
+          "end": 26,
+          "id": "1780055196460048385",
+          "start": 14,
+          "username": "lll_Libujin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124967458159415606",
+    "in_reply_to_user_id": "2066629255577182208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124947586197176784",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Antares04_64 @lll_Libujin 我一缸糯米砸他头上"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2124824741643182369",
+        "created_at": "2026-11-23T20:44:56.000Z",
+        "display_text_range": [
+          27,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T21:44:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124967458159415606"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2066629255577182208",
+              "start": 0,
+              "username": "Antares04_64"
+            },
+            {
+              "end": 26,
+              "id": "1780055196460048385",
+              "start": 14,
+              "username": "lll_Libujin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124967458159415606",
+        "in_reply_to_user_id": "2066629255577182208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124947586197176784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Antares04_64 @lll_Libujin 我一缸糯米砸他头上"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2066629255577182208",
+        "conversation_id": "2124824741643182369",
+        "created_at": "2026-11-23T19:25:58.000Z",
+        "display_text_range": [
+          13,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T20:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124947586197176784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1780055196460048385",
+              "start": 0,
+              "username": "lll_Libujin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124947586197176784",
+        "in_reply_to_user_id": "1780055196460048385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124824741643182369",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lll_Libujin 这已经不是一把糯米能解决的了，我要去糯米铺子买一缸糯米了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2124967458159415606",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 226,
+          "following_count": 277,
+          "like_count": 9904,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1470
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T21:10:54.000Z",
+        "description": "你好,你可以叫我煜或者04/ODer💊/双相/记忆力很差/自伤/生产日期:2010.9.8♂/正在学习药理学🧬/非必要不建证🏳️/喜欢同类看见会直接回/病娇?/欢迎私信互fo喵/家长完全放弃党😣…\n(这里是煜4.1)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "valence.top/ask/guw8bfpfa",
+                "end": 23,
+                "expanded_url": "https://valence.top/ask/guw8bfpfa",
+                "start": 0,
+                "url": "https://t.co/fQaT7HG38u"
+              }
+            ]
+          }
+        },
+        "id": "2066629255577182208",
+        "is_identity_verified": false,
+        "location": "＃心宿二",
+        "most_recent_tweet_id": "2124947662164373632",
+        "name": "煜",
+        "pinned_tweet_id": "2101331999436980589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066629255577182208/1790380516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066633487910866944/1KdcHk1w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 70,
+          "like_count": 1292,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 678
+        },
+        "url": "https://t.co/fQaT7HG38u",
+        "username": "Antares04_64",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-16T02:07:08.000Z",
+        "description": "你不可能认识的人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cigarette1161",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cigarette1161",
+                "start": 0,
+                "url": "https://t.co/QEJ0NP6EaP"
+              }
+            ]
+          }
+        },
+        "id": "1780055196460048385",
+        "is_identity_verified": false,
+        "location": "如记忆般虚无缥缈的回忆",
+        "most_recent_tweet_id": "2124843440056025112",
+        "name": "理不尽",
+        "pinned_tweet_id": "2120981915738275966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780055196460048385/1777009748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091484430825299968/FCon6xRa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 469,
+          "following_count": 424,
+          "like_count": 8801,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 1129
+        },
+        "url": "https://t.co/QEJ0NP6EaP",
+        "username": "lll_Libujin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2111282418237976823",
+    "created_at": "2026-10-17T07:21:35.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T08:21:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111356937468301427"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1910646792339046400",
+          "start": 0,
+          "username": "ArainnekoA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111356937468301427",
+    "in_reply_to_user_id": "1910646792339046400",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111282418237976823",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArainnekoA 可是魔女会凝火咒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2111282418237976823",
+        "created_at": "2026-10-17T07:21:35.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111356937468301427"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1910646792339046400",
+              "start": 0,
+              "username": "ArainnekoA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111356937468301427",
+        "in_reply_to_user_id": "1910646792339046400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111282418237976823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArainnekoA 可是魔女会凝火咒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910646792339046400",
+        "conversation_id": "2111282418237976823",
+        "created_at": "2026-10-17T02:25:28.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:25:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111282418237976823"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111282418237976823",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 77,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "魔女存在的话那应该是魔女对人放火而不是人轻松把魔女捆在架子上放火"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2111356937468301427",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 200,
+          "like_count": 5651,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 823
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T10:51:17.000Z",
+        "description": "吃💊吃死算了 欢迎互fo(´∀｀)♡\n精神状态不稳定...正在努力生活\n提问箱：https://t.co/b0hp5Ve5Vy（能回复的问题都会回复",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arainnekoa",
+                "end": 63,
+                "expanded_url": "https://ngl.link/arainnekoa",
+                "start": 40,
+                "url": "https://t.co/b0hp5Ve5Vy"
+              }
+            ]
+          }
+        },
+        "id": "1910646792339046400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111343988288770292",
+        "name": "rain",
+        "pinned_tweet_id": "2109405655719367136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910646792339046400/1791915680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110069479384506368/zqPW2gMy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 308,
+          "like_count": 1039,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 974
+        },
+        "url": "",
+        "username": "ArainnekoA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

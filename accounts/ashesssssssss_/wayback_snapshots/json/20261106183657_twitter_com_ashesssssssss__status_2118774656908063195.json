@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2118721066264862842",
+    "created_at": "2026-11-06T18:36:57.000Z",
+    "display_text_range": [
+      7,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T19:36:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118774656908063195"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2074188988391522304",
+          "start": 0,
+          "username": "qrdpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118774656908063195",
+    "in_reply_to_user_id": "2074188988391522304",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118721066264862842",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qrdpo 区区？！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2118721066264862842",
+        "created_at": "2026-11-06T18:36:57.000Z",
+        "display_text_range": [
+          7,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T19:36:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118774656908063195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2074188988391522304",
+              "start": 0,
+              "username": "qrdpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118774656908063195",
+        "in_reply_to_user_id": "2074188988391522304",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118721066264862842",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qrdpo 区区？！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074188988391522304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2118721066264862842",
+        "created_at": "2026-11-06T15:04:00.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118721066264862842"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118721066264862842",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 119,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人类友好，不是人类也友好（神是大爱的）\n07 男（老了）\n159/54（估计要孤独终老了）\nR18g/血图享受者（感觉超酷）\n目前无不良嗜好\n超喜欢亚文化（抽象也喜欢）\n没什么朋友（高强度玩手机）\n纯爱党\n百合、二次元、摇滚、哲学、艺术、穿搭（喜欢）\n网蛆一条\n有点社恐，有时会尴尬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2118774656908063195",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 242,
+          "like_count": 8050,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 1201
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T17:52:18.000Z",
+        "description": "混吃等死，希望世界和平，或者世界毀滅",
+        "id": "2074188988391522304",
+        "is_identity_verified": false,
+        "location": "school",
+        "most_recent_tweet_id": "2118772675174936642",
+        "name": "憂鬱なクラゲ",
+        "pinned_tweet_id": "2118721066264862842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074188988391522304/1783361280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074193475424444416/WJQW1Obt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 607,
+          "like_count": 22542,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 2205
+        },
+        "url": "",
+        "username": "qrdpo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

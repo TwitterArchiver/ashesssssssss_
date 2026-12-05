@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2111049273987272774",
+    "created_at": "2026-10-16T11:41:12.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T12:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111059882287976614"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1910646792339046400",
+          "start": 0,
+          "username": "ArainnekoA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111059882287976614",
+    "in_reply_to_user_id": "1910646792339046400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111049273987272774",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArainnekoA 猫娘女仆吗，呢很可爱了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2111049273987272774",
+        "created_at": "2026-10-16T11:41:12.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T12:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111059882287976614"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1910646792339046400",
+              "start": 0,
+              "username": "ArainnekoA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111059882287976614",
+        "in_reply_to_user_id": "1910646792339046400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111049273987272774",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArainnekoA 猫娘女仆吗，呢很可爱了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910646792339046400",
+        "conversation_id": "2111049273987272774",
+        "created_at": "2026-10-16T10:59:02.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:59:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111049273987272774"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111049273987272774",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "房间好乱。不想打扫，谁来帮我 要是家里🐱能变成猫娘就好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2111059882287976614",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110947954500698112/IIO-x7Yy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 194,
+          "like_count": 5459,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 783
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T10:51:17.000Z",
+        "description": "吃💊吃死算了 欢迎互fo(´∀｀)♡\n精神状态不稳定...正在努力生活\n提问箱：https://t.co/b0hp5Ve5Vy（能回复的问题都会回复",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arainnekoa",
+                "end": 63,
+                "expanded_url": "https://ngl.link/arainnekoa",
+                "start": 40,
+                "url": "https://t.co/b0hp5Ve5Vy"
+              }
+            ]
+          }
+        },
+        "id": "1910646792339046400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111049273987272774",
+        "name": "rain",
+        "pinned_tweet_id": "2109405655719367136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910646792339046400/1791915680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110069479384506368/zqPW2gMy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 296,
+          "like_count": 1010,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 933
+        },
+        "url": "",
+        "username": "ArainnekoA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

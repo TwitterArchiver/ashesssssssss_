@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2110405122853360096",
+    "created_at": "2026-10-14T19:39:50.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T20:39:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110455559132701149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2092326591690846208",
+          "start": 0,
+          "username": "BuOwxhn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110455559132701149",
+    "in_reply_to_user_id": "2092326591690846208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110405122853360096",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BuOwxhn 妈妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2808,
+        "media_key": "3_2110405111826542592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmqRI6W8AAjsaJ.jpg",
+        "width": 1256
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2110405122853360096",
+        "created_at": "2026-10-14T19:39:50.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T20:39:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110455559132701149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2092326591690846208",
+              "start": 0,
+              "username": "BuOwxhn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110455559132701149",
+        "in_reply_to_user_id": "2092326591690846208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110405122853360096",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BuOwxhn 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110405111826542592"
+          ]
+        },
+        "author_id": "2092326591690846208",
+        "conversation_id": "2110405122853360096",
+        "created_at": "2026-10-14T16:19:25.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:19:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110405122853360096"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dn4lxKdCgL",
+              "end": 37,
+              "expanded_url": "https://x.com/BuOwxhn/status/2110405122853360096/photo/1",
+              "media_key": "3_2110405111826542592",
+              "start": 14,
+              "url": "https://t.co/Dn4lxKdCgL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110405122853360096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110405111826542592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 150,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "神秘特效给我整成萝莉了🤣🤣 https://t.co/Dn4lxKdCgL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2110455559132701149",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089987931306131456/w8RjakEN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 191,
+          "like_count": 5267,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 745
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-25T19:03:47.000Z",
+        "description": "感觉自己每天好呆萌，好懵逼啊，怎么就活成这样了，好疑惑呀，好困惑，我就这样呆呆的望着这个世界，不管遇到什么困难都只能像一个绝望的老老实的农村人一样呆呆的愣在原地，半天只能蹦出一句啥呀",
+        "id": "2092326591690846208",
+        "is_identity_verified": false,
+        "location": "5.20km",
+        "most_recent_tweet_id": "2110405122853360096",
+        "name": "布偶",
+        "pinned_tweet_id": "2109306000305988015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092326591690846208/1789043953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097409107485769728/p71TIA3P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 75,
+          "like_count": 385,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 381
+        },
+        "url": "",
+        "username": "BuOwxhn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

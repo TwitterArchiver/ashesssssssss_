@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2114256935981900142",
+    "created_at": "2026-10-25T15:07:49.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T16:07:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114373371668451730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1047334345390903296",
+          "start": 0,
+          "username": "mvuyisijwaqa17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114373371668451730",
+    "in_reply_to_user_id": "1047334345390903296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114256935981900142",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mvuyisijwaqa17 盗图的"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15557,
+        "height": 3540,
+        "media_key": "13_2114254615109931008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114254615109931008/img/UoMfwR72W3_y3J03.jpg",
+        "public_metrics": {
+          "view_count": 4490
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114254615109931008/vid/avc1/320x524/bGJzMvcF0-a2T7VT.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114254615109931008/vid/avc1/480x786/gSidOOzx2Huq0Whk.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114254615109931008/vid/avc1/720x1180/FrIK8Brqg1ZI1T4r.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114254615109931008/pl/S-dO3lWe0IzDwN5C.m3u8?tag=14"
+          }
+        ],
+        "width": 2158
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2114256935981900142",
+        "created_at": "2026-10-25T15:07:49.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114373371668451730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1047334345390903296",
+              "start": 0,
+              "username": "mvuyisijwaqa17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114373371668451730",
+        "in_reply_to_user_id": "1047334345390903296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114256935981900142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mvuyisijwaqa17 盗图的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114254615109931008"
+          ]
+        },
+        "author_id": "1047334345390903296",
+        "conversation_id": "2114256935981900142",
+        "created_at": "2026-10-25T07:25:09.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:25:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114256935981900142"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 74,
+              "start": 71,
+              "tag": "网红"
+            },
+            {
+              "end": 78,
+              "start": 75,
+              "tag": "主播"
+            },
+            {
+              "end": 85,
+              "start": 81,
+              "tag": "女菩萨"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IqQt27YN2M",
+              "end": 109,
+              "expanded_url": "https://x.com/mvuyisijwaqa17/status/2114256935981900142/video/1",
+              "media_key": "13_2114254615109931008",
+              "start": 86,
+              "url": "https://t.co/IqQt27YN2M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114256935981900142",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114254615109931008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 186,
+          "impression_count": 10983,
+          "like_count": 664,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "小红书两次违规真发不出，只能推特发了...   \n\n   开脱！开脱！！！！ \n\n 上供！！！！！  Luo照 锐评一下不许说我🐻黑！！！\n\n#网红 #主播   #女菩萨 https://t.co/IqQt27YN2M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2114373371668451730",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 217,
+          "like_count": 6805,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 970
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-03T03:55:41.000Z",
+        "description": "",
+        "id": "1047334345390903296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114360942565925133",
+        "name": "一色雨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1047334345390903296/1792826186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113892322295611392/eG18t7GK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 119,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "mvuyisijwaqa17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

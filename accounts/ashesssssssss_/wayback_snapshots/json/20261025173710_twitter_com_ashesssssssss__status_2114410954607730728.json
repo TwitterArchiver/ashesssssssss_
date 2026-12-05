@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2114371460387238329",
+    "created_at": "2026-10-25T17:37:10.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T18:37:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114410954607730728"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089870275496054784",
+          "start": 0,
+          "username": "Yygl7439"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114410954607730728",
+    "in_reply_to_user_id": "2089870275496054784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114371460387238329",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yygl7439 问好"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2762,
+        "media_key": "3_2114371435565305856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfBnkQaUAAXPxD.jpg",
+        "width": 3680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2114371460387238329",
+        "created_at": "2026-10-25T17:37:10.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T18:37:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114410954607730728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089870275496054784",
+              "start": 0,
+              "username": "Yygl7439"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114410954607730728",
+        "in_reply_to_user_id": "2089870275496054784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114371460387238329",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yygl7439 问好"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114371435565305856"
+          ]
+        },
+        "author_id": "2089870275496054784",
+        "conversation_id": "2114371460387238329",
+        "created_at": "2026-10-25T15:00:13.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:00:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114371460387238329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CHKrpJfMMk",
+              "end": 26,
+              "expanded_url": "https://x.com/Yygl7439/status/2114371460387238329/photo/1",
+              "media_key": "3_2114371435565305856",
+              "start": 3,
+              "url": "https://t.co/CHKrpJfMMk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114371460387238329",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114371435565305856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 990,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "问号 https://t.co/CHKrpJfMMk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2114410954607730728",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 216,
+          "like_count": 6820,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 973
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T00:22:35.000Z",
+        "description": "会不会也有人琢磨着如何亲近我",
+        "id": "2089870275496054784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114384488461652052",
+        "name": "点",
+        "pinned_tweet_id": "2104960799215403403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089870275496054784/1789744288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100965797321699328/bANtNdWR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 104,
+          "like_count": 3327,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 884
+        },
+        "url": "",
+        "username": "Yygl7439",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

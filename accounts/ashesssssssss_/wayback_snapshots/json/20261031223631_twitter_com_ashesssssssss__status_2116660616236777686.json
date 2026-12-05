@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116243653312254124",
+    "created_at": "2026-10-31T22:36:31.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T23:36:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116660616236777686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1376002560948117507",
+          "start": 0,
+          "username": "redkgami"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116660616236777686",
+    "in_reply_to_user_id": "1376002560948117507",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116649775600947372",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@redkgami 其实还有好多来着"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116243653312254124",
+        "created_at": "2026-10-31T22:36:31.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T23:36:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116660616236777686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1376002560948117507",
+              "start": 0,
+              "username": "redkgami"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116660616236777686",
+        "in_reply_to_user_id": "1376002560948117507",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116649775600947372",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@redkgami 其实还有好多来着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1376002560948117507",
+        "conversation_id": "2116243653312254124",
+        "created_at": "2026-10-31T21:53:26.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T22:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116649775600947372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116649775600947372",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116586586259525685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 上推特这么久终于看到第二个玩金属的了😢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2116660616236777686",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116158450602520576/-wgHMmJe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 225,
+          "like_count": 7366,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 1071
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-28T02:46:00.000Z",
+        "description": "宝妈全职在家搞黑金 力金 死金 死核 金属核，好舒服呀🥰\n顺女 偶尔见证 adhd+asd，高浓度重型 低浓度偷猴 以撒 泰拉 灾厄",
+        "id": "1376002560948117507",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116652422705881164",
+        "name": "L∞p Spinner",
+        "pinned_tweet_id": "1403568987531796483",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1376002560948117507/1763748827",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1599379912581730304/ZQig8-L-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 109,
+          "like_count": 265,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 566
+        },
+        "url": "",
+        "username": "redkgami",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

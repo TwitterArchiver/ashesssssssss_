@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2117748699774459905",
+    "created_at": "2026-11-03T22:40:10.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T23:40:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117748699774459905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2089890624392536064",
+          "start": 3,
+          "username": "friedricew2hvr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117748699774459905",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117594700274098530",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @friedricew2hvr: 治疗抑郁症为什么不直接注射甲基苯丙胺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2117748699774459905",
+        "created_at": "2026-11-03T22:40:10.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T23:40:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117748699774459905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2089890624392536064",
+              "start": 3,
+              "username": "friedricew2hvr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117748699774459905",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117594700274098530",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @friedricew2hvr: 治疗抑郁症为什么不直接注射甲基苯丙胺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089890624392536064",
+        "conversation_id": "2117594700274098530",
+        "created_at": "2026-11-03T12:28:14.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:28:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117594700274098530"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117594700274098530",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2338,
+          "like_count": 48,
+          "quote_count": 2,
+          "reply_count": 21,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "治疗抑郁症为什么不直接注射甲基苯丙胺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2117748699774459905",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 197,
+          "following_count": 233,
+          "like_count": 7684,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1134
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T01:43:14.000Z",
+        "description": "中华人民共和国前主席，留言区https://t.co/y8W7UG2CHS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/yueshi86156",
+                "end": 37,
+                "expanded_url": "https://3words.ngl.link/yueshi86156",
+                "start": 14,
+                "url": "https://t.co/y8W7UG2CHS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "people.com",
+                "end": 23,
+                "expanded_url": "http://www.people.com",
+                "start": 0,
+                "url": "https://t.co/dAg9GW5HXA"
+              }
+            ]
+          }
+        },
+        "id": "2089890624392536064",
+        "is_identity_verified": false,
+        "location": "北京玉泉山养老中心",
+        "most_recent_tweet_id": "2117623913244946755",
+        "name": "胡锦涛",
+        "pinned_tweet_id": "2116168522522853423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089890624392536064/1791107957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108511183133343744/FRKypZrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1050,
+          "following_count": 402,
+          "like_count": 3193,
+          "listed_count": 1,
+          "media_count": 223,
+          "tweet_count": 1396
+        },
+        "url": "https://t.co/dAg9GW5HXA",
+        "username": "friedricew2hvr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

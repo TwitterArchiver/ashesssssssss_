@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2119055799968473522",
+    "created_at": "2026-11-07T20:18:59.000Z",
+    "display_text_range": [
+      17,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T21:18:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119162720880914851"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1695926541337903104",
+          "start": 0,
+          "username": "Angelkawaii_xx_"
+        },
+        {
+          "end": 32,
+          "id": "1775522951749591040",
+          "start": 17,
+          "username": "binbin77930833"
+        },
+        {
+          "end": 49,
+          "id": "1377860792599519237",
+          "start": 33,
+          "username": "alexder51947745"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119162720880914851",
+    "in_reply_to_user_id": "1695926541337903104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119055799968473522",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Angelkawaii_xx_ @binbin77930833 @alexder51947745 \n山东银集合！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1223,
+        "media_key": "3_2119055769924669440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhl_tmaEAAQqTt.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2119055799968473522",
+        "created_at": "2026-11-07T20:18:59.000Z",
+        "display_text_range": [
+          17,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T21:18:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119162720880914851"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1695926541337903104",
+              "start": 0,
+              "username": "Angelkawaii_xx_"
+            },
+            {
+              "end": 32,
+              "id": "1775522951749591040",
+              "start": 17,
+              "username": "binbin77930833"
+            },
+            {
+              "end": 49,
+              "id": "1377860792599519237",
+              "start": 33,
+              "username": "alexder51947745"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119162720880914851",
+        "in_reply_to_user_id": "1695926541337903104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119055799968473522",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Angelkawaii_xx_ @binbin77930833 @alexder51947745 \n山东银集合！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119055769924669440"
+          ]
+        },
+        "author_id": "1695926541337903104",
+        "conversation_id": "2119055799968473522",
+        "created_at": "2026-11-07T13:14:07.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:14:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119055799968473522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mj9d8BTMVl",
+              "end": 23,
+              "expanded_url": "https://x.com/Angelkawaii_xx_/status/2119055799968473522/photo/1",
+              "media_key": "3_2119055769924669440",
+              "start": 0,
+              "url": "https://t.co/mj9d8BTMVl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119055799968473522",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2119055769924669440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/mj9d8BTMVl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2119162720880914851",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 242,
+          "like_count": 8146,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 1234
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-27T22:29:38.000Z",
+        "description": "亲爱的……我还不知道",
+        "id": "1695926541337903104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119119285205512580",
+        "name": "神的游戏",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116991618360225793/7fP54S5y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 121,
+          "like_count": 388,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 272
+        },
+        "url": "",
+        "username": "Angelkawaii_xx_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-03T13:57:29.000Z",
+        "description": "07年丨无证含糖丨mtf丨提供免费药物咨询丨药理低能选手丨互fo😭😭😭丨愿每一个药物滥用者脱离深渊丨一切曾经的错误最后都要买单，最后谁都逃不掉 匿名提问https://t.co/72Eg4eXf8L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/binbin779",
+                "end": 99,
+                "expanded_url": "https://ngl.link/binbin779",
+                "start": 76,
+                "url": "https://t.co/72Eg4eXf8L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/JSuLk93yzh"
+              }
+            ]
+          }
+        },
+        "id": "1775522951749591040",
+        "is_identity_verified": false,
+        "location": "普瑞巴林工厂🏭",
+        "most_recent_tweet_id": "2117932250985844819",
+        "name": "Rosemary🍥🏳️‍⚧️️‍",
+        "pinned_tweet_id": "2070154449046437916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775522951749591040/1789575342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009670845724274690/Dujk7KSM_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 422,
+          "like_count": 3218,
+          "listed_count": 2,
+          "media_count": 104,
+          "tweet_count": 884
+        },
+        "url": "https://t.co/JSuLk93yzh",
+        "username": "binbin77930833",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-02T05:49:54.000Z",
+        "description": "自由意志主义者 友跨 支持平权 想要成为一个可爱的人 mtx",
+        "id": "1377860792599519237",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119084318257795338",
+        "name": "糖渍胡萝卜🏳️‍⚧️🇺🇦",
+        "pinned_tweet_id": "1742408171870953829",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1725356277973520384/Qu66uhAC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1101,
+          "following_count": 3179,
+          "like_count": 213194,
+          "listed_count": 4,
+          "media_count": 56,
+          "tweet_count": 11368
+        },
+        "url": "",
+        "username": "alexder51947745",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

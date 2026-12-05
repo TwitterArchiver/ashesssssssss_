@@ -1,0 +1,151 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2121247425428107445",
+    "created_at": "2026-11-13T14:22:51.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T15:22:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121247425428107445"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "歌曲名《Black Spell of Destruction》，由 Burzum 演唱，收录于《Burzum》专辑中，《Black Spell of Destruction》下载，《Black Spell of Destruction》在线试听，更多Black Spell of Destruction相关歌曲推荐，尽在网易云音乐",
+          "display_url": "163cn.tv/bkVXPSwK",
+          "end": 23,
+          "expanded_url": "https://163cn.tv/bkVXPSwK",
+          "start": 0,
+          "status": 200,
+          "title": "Black Spell of Destruction - Burzum - 单曲 - 网易云音乐",
+          "unwound_url": "https://y.music.163.com/m/song?id=2193675&uct2=QWkwW2pH9yeIfM3rZ1Glsg%3D%3D&fx-wechatnew=t1&fx-wxqd=&fx-wordtest=&fx-listentest=t3&ts-wakeup=t1&ts-wakeup-reversal=&H5_DownloadVIPGift=&playerUIModeId=1379005&PlayerStyles_SynchronousSharing=t3&dlt=0846&app_version=9.5.50&sc=wm&tn=",
+          "url": "https://t.co/cYBMx01nsA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121247425428107445",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/cYBMx01nsA"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2121247425428107445",
+        "created_at": "2026-11-13T14:22:51.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:22:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121247425428107445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "歌曲名《Black Spell of Destruction》，由 Burzum 演唱，收录于《Burzum》专辑中，《Black Spell of Destruction》下载，《Black Spell of Destruction》在线试听，更多Black Spell of Destruction相关歌曲推荐，尽在网易云音乐",
+              "display_url": "163cn.tv/bkVXPSwK",
+              "end": 23,
+              "expanded_url": "https://163cn.tv/bkVXPSwK",
+              "start": 0,
+              "status": 200,
+              "title": "Black Spell of Destruction - Burzum - 单曲 - 网易云音乐",
+              "unwound_url": "https://y.music.163.com/m/song?id=2193675&uct2=QWkwW2pH9yeIfM3rZ1Glsg%3D%3D&fx-wechatnew=t1&fx-wxqd=&fx-wordtest=&fx-listentest=t3&ts-wakeup=t1&ts-wakeup-reversal=&H5_DownloadVIPGift=&playerUIModeId=1379005&PlayerStyles_SynchronousSharing=t3&dlt=0846&app_version=9.5.50&sc=wm&tn=",
+              "url": "https://t.co/cYBMx01nsA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121247425428107445",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/cYBMx01nsA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2121247425428107445",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 256,
+          "like_count": 8738,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 1312
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

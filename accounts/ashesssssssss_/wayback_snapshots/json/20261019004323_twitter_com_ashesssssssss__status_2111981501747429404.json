@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2111915000227086552",
+    "created_at": "2026-10-19T00:43:23.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T01:43:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111981501747429404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1680829090738356224",
+          "start": 0,
+          "username": "XXIstStar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111981501747429404",
+    "in_reply_to_user_id": "1680829090738356224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111915000227086552",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XXIstStar 哇正太"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30033,
+        "height": 1280,
+        "media_key": "13_2111914970447482880",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111914970447482880/img/VB-N8jrFLNdY6vGo.jpg",
+        "public_metrics": {
+          "view_count": 33
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111914970447482880/vid/avc1/320x568/7VpZEp9sZJhck1eh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111914970447482880/vid/avc1/480x852/8baBZbo_yEEhbxrX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111914970447482880/vid/avc1/720x1280/VWxSGAajZ081joNK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111914970447482880/pl/DYo7hFKv3zqC4Db3.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2111915000227086552",
+        "created_at": "2026-10-19T00:43:23.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T01:43:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111981501747429404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1680829090738356224",
+              "start": 0,
+              "username": "XXIstStar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111981501747429404",
+        "in_reply_to_user_id": "1680829090738356224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111915000227086552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XXIstStar 哇正太"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111914970447482880"
+          ]
+        },
+        "author_id": "1680829090738356224",
+        "conversation_id": "2111915000227086552",
+        "created_at": "2026-10-18T20:19:08.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T21:19:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111915000227086552"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pGPIsWngRZ",
+              "end": 34,
+              "expanded_url": "https://x.com/XXIstStar/status/2111915000227086552/video/1",
+              "media_key": "13_2111914970447482880",
+              "start": 11,
+              "url": "https://t.co/pGPIsWngRZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111915000227086552",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111914970447482880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 105,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我新剪了一个刘海。。 https://t.co/pGPIsWngRZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2111981501747429404",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 200,
+          "like_count": 5907,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 864
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-17T06:38:00.000Z",
+        "description": "原谅过去却放不过自己\n防炸@ovo4221",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "ovo4221"
+              }
+            ]
+          }
+        },
+        "id": "1680829090738356224",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2111915000227086552",
+        "name": "21",
+        "pinned_tweet_id": "2103208097162641777",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680829090738356224/1792036620",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110993679695728640/_50c4kl5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 334,
+          "following_count": 328,
+          "like_count": 898,
+          "listed_count": 1,
+          "media_count": 45,
+          "tweet_count": 242
+        },
+        "url": "",
+        "username": "XXIstStar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

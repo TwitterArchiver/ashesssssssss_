@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2117262206530441585",
+    "created_at": "2026-11-02T14:43:04.000Z",
+    "display_text_range": [
+      7,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:43:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117266246374748536"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2074188988391522304",
+          "start": 0,
+          "username": "qrdpo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117266246374748536",
+    "in_reply_to_user_id": "2074188988391522304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117262206530441585",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qrdpo 被ghostban了吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2117262206530441585",
+        "created_at": "2026-11-02T14:43:04.000Z",
+        "display_text_range": [
+          7,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:43:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117266246374748536"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2074188988391522304",
+              "start": 0,
+              "username": "qrdpo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117266246374748536",
+        "in_reply_to_user_id": "2074188988391522304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117262206530441585",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qrdpo 被ghostban了吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074188988391522304",
+        "conversation_id": "2117262206530441585",
+        "created_at": "2026-11-02T14:27:01.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117262206530441585"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117262206530441585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的帖子是滚木吗感觉别人都看不见啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2117266246374748536",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 230,
+          "like_count": 7512,
+          "listed_count": 0,
+          "media_count": 58,
+          "tweet_count": 1104
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T17:52:18.000Z",
+        "description": "混吃等死，希望世界和平，或者世界毀滅",
+        "id": "2074188988391522304",
+        "is_identity_verified": false,
+        "location": "school",
+        "most_recent_tweet_id": "2117265900416180346",
+        "name": "憂鬱なクラゲ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074188988391522304/1783361280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074193475424444416/WJQW1Obt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 459,
+          "like_count": 17535,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 1684
+        },
+        "url": "",
+        "username": "qrdpo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

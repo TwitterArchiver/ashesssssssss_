@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116887735919399312",
+    "created_at": "2026-11-01T14:12:58.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T15:12:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116896282895638749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1626209229542666240",
+          "start": 0,
+          "username": "Himenoskyland"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116896282895638749",
+    "in_reply_to_user_id": "1626209229542666240",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116887735919399312",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Himenoskyland 好萌呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2733,
+        "height": 1280,
+        "media_key": "13_2116887678960709632",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116887678960709632/img/ah3qH3XyAL-t5-7C.jpg",
+        "public_metrics": {
+          "view_count": 19
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116887678960709632/vid/avc1/320x568/w9YA6C4ml8qJHdGp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116887678960709632/vid/avc1/480x852/BbNcmoZ90qwgZrW2.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116887678960709632/vid/avc1/720x1280/3C7CtmW5aLmSqpPC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116887678960709632/pl/DAQygmGeqbpu2OXy.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116887735919399312",
+        "created_at": "2026-11-01T14:12:58.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116896282895638749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1626209229542666240",
+              "start": 0,
+              "username": "Himenoskyland"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116896282895638749",
+        "in_reply_to_user_id": "1626209229542666240",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116887735919399312",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Himenoskyland 好萌呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116887678960709632"
+          ]
+        },
+        "author_id": "1626209229542666240",
+        "conversation_id": "2116887735919399312",
+        "created_at": "2026-11-01T13:39:00.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116887735919399312"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OsAa9Sd9Tf",
+              "end": 47,
+              "expanded_url": "https://x.com/Himenoskyland/status/2116887735919399312/video/1",
+              "media_key": "13_2116887678960709632",
+              "start": 24,
+              "url": "https://t.co/OsAa9Sd9Tf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116887735919399312",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116887678960709632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽大哥你谁\n这个萌萌哒一米八小正太谁想被凿了 https://t.co/OsAa9Sd9Tf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2116896282895638749",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 228,
+          "like_count": 7429,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 1090
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T13:18:24.000Z",
+        "description": "姬野真嗑药号｜读陀｜打喷3｜oder｜分裂情感性障碍｜INTP｜ftx｜enby🏳️‍⚧️｜he/they｜别人说我要在简介写上一个正能量的根正苗红高中男老师好青年，不然我会被杀死。\n提问箱：https://t.co/xj61wXv6nQ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/skyland57437",
+                "end": 119,
+                "expanded_url": "https://ngl.link/skyland57437",
+                "start": 96,
+                "url": "https://t.co/xj61wXv6nQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Y_aYh0eqcfZmY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Y_aYh0eqcfZmYjZl",
+                "start": 0,
+                "url": "https://t.co/SeILV17tKQ"
+              }
+            ]
+          }
+        },
+        "id": "1626209229542666240",
+        "is_identity_verified": false,
+        "location": "🚪52/88/288/520",
+        "most_recent_tweet_id": "2116887735919399312",
+        "name": "真",
+        "pinned_tweet_id": "2115514755431735666",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626209229542666240/1793364188",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116148838608388097/0rsgwCqc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 341,
+          "like_count": 2848,
+          "listed_count": 1,
+          "media_count": 107,
+          "tweet_count": 1687
+        },
+        "url": "https://t.co/SeILV17tKQ",
+        "username": "Himenoskyland",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

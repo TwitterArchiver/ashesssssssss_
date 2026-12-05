@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126614121005363200"
+      ]
+    },
+    "author_id": "1908794052973084672",
+    "conversation_id": "2126522135875350867",
+    "created_at": "2026-11-28T09:48:15.000Z",
+    "display_text_range": [
+      12,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:48:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126614137069588890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1600001098651029505",
+          "start": 0,
+          "username": "ShenHuaAISI"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qmopa0r7qR",
+          "end": 36,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2126614137069588890/photo/1",
+          "media_key": "3_2126614121005363200",
+          "start": 13,
+          "url": "https://t.co/qmopa0r7qR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126614137069588890",
+    "in_reply_to_user_id": "1600001098651029505",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2126614121005363200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126522135875350867",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ShenHuaAISI https://t.co/qmopa0r7qR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2022,
+        "media_key": "3_2126614121005363200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNARpjasAAzrie.jpg",
+        "width": 1384
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126614121005363200"
+          ]
+        },
+        "author_id": "1908794052973084672",
+        "conversation_id": "2126522135875350867",
+        "created_at": "2026-11-28T09:48:15.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:48:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126614137069588890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1600001098651029505",
+              "start": 0,
+              "username": "ShenHuaAISI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qmopa0r7qR",
+              "end": 36,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2126614137069588890/photo/1",
+              "media_key": "3_2126614121005363200",
+              "start": 13,
+              "url": "https://t.co/qmopa0r7qR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126614137069588890",
+        "in_reply_to_user_id": "1600001098651029505",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126614121005363200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126522135875350867",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ShenHuaAISI https://t.co/qmopa0r7qR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1600001098651029505",
+        "conversation_id": "2126522135875350867",
+        "created_at": "2026-11-28T03:42:40.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:42:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126522135875350867"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126522135875350867",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 312,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "所有人，停止午饭的进食，帮我寻找大姐姐色图！🥸"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2126614137069588890",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 291,
+          "like_count": 10258,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 1540
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-06T05:36:12.000Z",
+        "description": "06/大肥鱼教主🐳\n每日分享DeepSeek娘二创图片🎨\n喜欢和大家一起交流学习AI/自媒体等内容\n部分图片源自网络，侵权请联系删除🙏",
+        "id": "1600001098651029505",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126613968236195859",
+        "name": "克丽斯腾Kristen✨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1600001098651029505/1791876312",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109908295125483521/Z5uanjdF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6851,
+          "following_count": 4208,
+          "like_count": 51689,
+          "listed_count": 13,
+          "media_count": 525,
+          "tweet_count": 34101
+        },
+        "url": "",
+        "username": "ShenHuaAISI",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

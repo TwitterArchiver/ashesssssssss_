@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2115717342432989562",
+    "created_at": "2026-10-29T09:37:46.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:37:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115739862464971194"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1720722874829570048",
+          "start": 0,
+          "username": "07linseven"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115739862464971194",
+    "in_reply_to_user_id": "1720722874829570048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115717342432989562",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@07linseven 其实是邓院"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2115717342432989562",
+        "created_at": "2026-10-29T09:37:46.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:37:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115739862464971194"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720722874829570048",
+              "start": 0,
+              "username": "07linseven"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115739862464971194",
+        "in_reply_to_user_id": "1720722874829570048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115717342432989562",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@07linseven 其实是邓院"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720722874829570048",
+        "conversation_id": "2115717342432989562",
+        "created_at": "2026-10-29T08:08:17.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:08:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115717342432989562"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115717342432989562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "马院的老师全都是群傻逼真的很难想象都2026年了AI都在写代码了马院的课程居然还要求全手写而且要求多的要死"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2115739862464971194",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 215,
+          "like_count": 7066,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 1010
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-04T08:41:30.000Z",
+        "description": "∣已梦游国家50+ | ｜男女混血 | 渝籍猪猪  | \n| 985没考 | 资深掌握汉语｜猪｜\n无门槛但是只欢迎有礼貌的好宝宝❤️要是真的很喜欢我想打赏就打赏一张小月卡就好了多的钱自己拿去买点好吃的❤️",
+        "id": "1720722874829570048",
+        "is_identity_verified": false,
+        "location": "重庆奶龙大学",
+        "most_recent_tweet_id": "2115717342432989562",
+        "name": "臨柒",
+        "pinned_tweet_id": "2104013752828084292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720722874829570048/1775104531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100036549215989760/AGtHS0fC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2085,
+          "following_count": 38,
+          "like_count": 286,
+          "listed_count": 9,
+          "media_count": 81,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "07linseven",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

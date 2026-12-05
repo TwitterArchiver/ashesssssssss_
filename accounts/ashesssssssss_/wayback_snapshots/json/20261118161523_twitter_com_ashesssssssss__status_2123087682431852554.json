@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2123087682431852554",
+    "created_at": "2026-11-18T16:15:23.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T17:15:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123087682431852554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2110811158999678976",
+          "start": 3,
+          "username": "wanghongwen117"
+        },
+        {
+          "end": 35,
+          "id": "1260553941714186241",
+          "start": 20,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123087682431852554",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122872394952130640",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wanghongwen117: @whyyoutouzhele 一帮死爹烂妈的畜牲，你再怎么借钱也不能像一个素未谋面，连认识都不认识的老人去借啊，有没有一点羞耻心？能这么废物，我也是没见到过，不如直接找块豆腐撞死算了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2123087682431852554",
+        "created_at": "2026-11-18T16:15:23.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:15:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123087682431852554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2110811158999678976",
+              "start": 3,
+              "username": "wanghongwen117"
+            },
+            {
+              "end": 35,
+              "id": "1260553941714186241",
+              "start": 20,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123087682431852554",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122872394952130640",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wanghongwen117: @whyyoutouzhele 一帮死爹烂妈的畜牲，你再怎么借钱也不能像一个素未谋面，连认识都不认识的老人去借啊，有没有一点羞耻心？能这么废物，我也是没见到过，不如直接找块豆腐撞死算了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110811158999678976",
+        "conversation_id": "2122834670203154468",
+        "created_at": "2026-11-18T01:59:54.000Z",
+        "display_text_range": [
+          16,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T02:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122872394952130640"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122872394952130640",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 48781,
+          "like_count": 2969,
+          "quote_count": 1,
+          "reply_count": 46,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122834670203154468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele 一帮死爹烂妈的畜牲，你再怎么借钱也不能像一个素未谋面，连认识都不认识的老人去借啊，有没有一点羞耻心？能这么废物，我也是没见到过，不如直接找块豆腐撞死算了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2123087682431852554",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 261,
+          "like_count": 9212,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 1366
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T19:15:09.000Z",
+        "description": "中共中央主席，国家主席，中央军委主席   \n          Bolshevism    V.l. L    ☭",
+        "id": "2110811158999678976",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2123034902828580931",
+        "name": "王洪文",
+        "pinned_tweet_id": "2118423467054010422",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113577297492234240/mz_wRbDW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 235,
+          "like_count": 1724,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 561
+        },
+        "url": "",
+        "username": "wanghongwen117",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2123083817896345813",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2285023,
+          "following_count": 1084,
+          "like_count": 10779,
+          "listed_count": 8975,
+          "media_count": 57145,
+          "tweet_count": 64595
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2122913397222342669",
+    "created_at": "2026-11-18T06:22:12.000Z",
+    "display_text_range": [
+      11,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:22:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122938405461844365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1674372721726357504",
+          "start": 0,
+          "username": "rosy15811"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122938405461844365",
+    "in_reply_to_user_id": "1674372721726357504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122913397222342669",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rosy15811 成为新的小众猎奇癖圈子，大量健全涌入，然后大街上就会出现我昨天喝了三瓶碘伏的小孩"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2122913397222342669",
+        "created_at": "2026-11-18T06:22:12.000Z",
+        "display_text_range": [
+          11,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:22:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122938405461844365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1674372721726357504",
+              "start": 0,
+              "username": "rosy15811"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122938405461844365",
+        "in_reply_to_user_id": "1674372721726357504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122913397222342669",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rosy15811 成为新的小众猎奇癖圈子，大量健全涌入，然后大街上就会出现我昨天喝了三瓶碘伏的小孩"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1674372721726357504",
+        "conversation_id": "2122913397222342669",
+        "created_at": "2026-11-18T04:42:50.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T05:42:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122913397222342669"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122913397222342669",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真心感觉把哦滴跨圈这类东西捅到大众视野下除了让一般路过看个猎奇屁用没有"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2122938405461844365",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209,
+          "following_count": 260,
+          "like_count": 9169,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 1351
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-29T11:02:39.000Z",
+        "description": "庆贺我与你与不会再相遇的世界，那个秋天我们最后一次去田埂上踢球，不会再有的意思就是再也不会有了\n就这样吧。\n\n/male/cis-genderless/aro-ace/sex-averse/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kasumi60",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kasumi60",
+                "start": 0,
+                "url": "https://t.co/vAXfGSs7OY"
+              }
+            ]
+          }
+        },
+        "id": "1674372721726357504",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2122936991889375707",
+        "name": "最後冬的以淚洗面",
+        "pinned_tweet_id": "2095141574116245505",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1674372721726357504/1785613567",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117645493853622272/V0dzPgUW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 149,
+          "like_count": 14047,
+          "listed_count": 1,
+          "media_count": 87,
+          "tweet_count": 1667
+        },
+        "url": "https://t.co/vAXfGSs7OY",
+        "username": "rosy15811",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

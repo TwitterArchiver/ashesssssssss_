@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116243653312254124",
+    "created_at": "2026-10-31T15:25:38.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T16:25:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116552181268598880"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1689906518446182400",
+          "start": 0,
+          "username": "KiriyoruYuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116552181268598880",
+    "in_reply_to_user_id": "1689906518446182400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116548809262313728",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KiriyoruYuki 你有地狱火吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116243653312254124",
+        "created_at": "2026-10-31T15:25:38.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:25:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116552181268598880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1689906518446182400",
+              "start": 0,
+              "username": "KiriyoruYuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116552181268598880",
+        "in_reply_to_user_id": "1689906518446182400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116548809262313728",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KiriyoruYuki 你有地狱火吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689906518446182400",
+        "conversation_id": "2116243653312254124",
+        "created_at": "2026-10-31T15:12:14.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116548809262313728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116548809262313728",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116243653312254124",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 我是武装直升机"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2116552181268598880",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116158450602520576/-wgHMmJe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 223,
+          "like_count": 7335,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 1060
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T07:48:33.000Z",
+        "description": "乱fo乱评乱发帖号…\n我是谁?一个混了18年然后发现自己废物一个可又想打游戏玩刀做刀学日语润可都要从0开始并因太孤寂渴望感情于是觉醒自恨人格妄图提升自己却只能在广东某破本计科混日子同时试图追寻理想的生理男心理enby🏳️‍🌈永恒轮回玩家与咖啡因依赖患者\n欢迎找我闲聊,在没有现实顾虑的这里\n也许我能给你些不一样的回复",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KiriyoruYuki",
+                "end": 23,
+                "expanded_url": "http://t.me/KiriyoruYuki",
+                "start": 0,
+                "url": "https://t.co/RnF1R1Npho"
+              }
+            ]
+          }
+        },
+        "id": "1689906518446182400",
+        "is_identity_verified": false,
+        "location": "廣東童貞技師小學",
+        "most_recent_tweet_id": "2116549482670350724",
+        "name": "霧夜 ユキ",
+        "pinned_tweet_id": "2114747043923263573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689906518446182400/1793456943",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110040178958168064/BuMisjb2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 395,
+          "following_count": 494,
+          "like_count": 5595,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 1103
+        },
+        "url": "https://t.co/RnF1R1Npho",
+        "username": "KiriyoruYuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

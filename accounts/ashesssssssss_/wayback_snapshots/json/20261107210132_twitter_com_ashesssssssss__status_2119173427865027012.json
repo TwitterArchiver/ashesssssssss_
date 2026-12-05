@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2119059959854027140",
+    "created_at": "2026-11-07T21:01:32.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T22:01:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119173427865027012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2096841020331978753",
+          "start": 0,
+          "username": "x1wtgywb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119173427865027012",
+    "in_reply_to_user_id": "2096841020331978753",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119059959854027140",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@x1wtgywb 坐看互关打架"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1079,
+        "media_key": "3_2119059948047106048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhpy6UbAAAEBhQ.jpg",
+        "width": 828
+      },
+      {
+        "height": 855,
+        "media_key": "3_2119059948076519425",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhpy6bb0AExjKI.jpg",
+        "width": 1850
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2119059959854027140",
+        "created_at": "2026-11-07T21:01:32.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T22:01:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119173427865027012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2096841020331978753",
+              "start": 0,
+              "username": "x1wtgywb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119173427865027012",
+        "in_reply_to_user_id": "2096841020331978753",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119059959854027140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@x1wtgywb 坐看互关打架"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119059948047106048",
+            "3_2119059948076519425"
+          ]
+        },
+        "author_id": "2096841020331978753",
+        "conversation_id": "2119059959854027140",
+        "created_at": "2026-11-07T13:30:39.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:30:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119059959854027140"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/akuG05cBSW",
+              "end": 101,
+              "expanded_url": "https://x.com/x1wtgywb/status/2119059959854027140/photo/1",
+              "media_key": "3_2119059948047106048",
+              "start": 78,
+              "url": "https://t.co/akuG05cBSW"
+            },
+            {
+              "display_url": "pic.x.com/akuG05cBSW",
+              "end": 101,
+              "expanded_url": "https://x.com/x1wtgywb/status/2119059959854027140/photo/1",
+              "media_key": "3_2119059948076519425",
+              "start": 78,
+              "url": "https://t.co/akuG05cBSW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119059959854027140",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119059948047106048"
+          },
+          {
+            "media_key": "3_2119059948076519425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 156,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这帮白左素食主义真死爹娘吧 神他妈大豆蛋白是最优质蛋白来源所以不应该饲养肉畜剥削动物 脑子长屁眼里去了？圣母婊癌症发作还真以为自己能点评世界了 。乐子😹🫵 https://t.co/akuG05cBSW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2119173427865027012",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 242,
+          "like_count": 8175,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1238
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T06:01:47.000Z",
+        "description": "🦌@serum_madn43270\nhe/him｜transmasc｜↘️｜17｜精神障害日子人\n💊🔪🩸🚬🍺WARNING\n上网只是为了嘴臭 你不骂我我就对你友好",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "serum_madn43270"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/x1wtg6b",
+                "end": 23,
+                "expanded_url": "https://ngl.link/x1wtg6b",
+                "start": 0,
+                "url": "https://t.co/yXTFR9o0x8"
+              }
+            ]
+          }
+        },
+        "id": "2096841020331978753",
+        "is_identity_verified": false,
+        "location": "账号内容均由ai生成",
+        "most_recent_tweet_id": "2119163681238024472",
+        "name": "叉1",
+        "pinned_tweet_id": "2117847243504095382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096841020331978753/1790229652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116680773436932096/dl7cfHEa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 285,
+          "like_count": 3848,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2124
+        },
+        "url": "https://t.co/yXTFR9o0x8",
+        "username": "x1wtgywb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

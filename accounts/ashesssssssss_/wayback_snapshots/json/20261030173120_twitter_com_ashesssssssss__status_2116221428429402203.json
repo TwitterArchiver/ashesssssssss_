@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116176247047045523",
+    "created_at": "2026-10-30T17:31:20.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T18:31:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116221428429402203"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2096315280783982593",
+          "start": 0,
+          "username": "onlyangelqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116221428429402203",
+    "in_reply_to_user_id": "2096315280783982593",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116176247047045523",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@onlyangelqwq 可以找ai但"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116176247047045523",
+        "created_at": "2026-10-30T17:31:20.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:31:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116221428429402203"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2096315280783982593",
+              "start": 0,
+              "username": "onlyangelqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116221428429402203",
+        "in_reply_to_user_id": "2096315280783982593",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116176247047045523",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@onlyangelqwq 可以找ai但"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096315280783982593",
+        "conversation_id": "2116176247047045523",
+        "created_at": "2026-10-30T14:31:48.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:31:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116176247047045523"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116176247047045523",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 108,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "圣诞节再找不到个对象，我死这。气死我了气死我了气死我了气死我了我已经接近小半年没恋爱了但是老铁们我发现忍受孤独比忍受傻逼好多了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2116221428429402203",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116158450602520576/-wgHMmJe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 216,
+          "like_count": 7224,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 1041
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-05T19:12:13.000Z",
+        "description": "LGBTQ+友好🕊️\n我是俟俟／77／七七\n💛🤍💜🖤\n不喜欢我就划走，没有义务迎合你:)\n喜欢可爱的人欢迎扩列互fo喵",
+        "id": "2096315280783982593",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116211757618430412",
+        "name": "我吻盐和你苍白的嘴唇",
+        "pinned_tweet_id": "2112586805694648670",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096315280783982593/1792849823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116211619718135808/PfWw3VcL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 81,
+          "like_count": 3587,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 401
+        },
+        "url": "",
+        "username": "onlyangelqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

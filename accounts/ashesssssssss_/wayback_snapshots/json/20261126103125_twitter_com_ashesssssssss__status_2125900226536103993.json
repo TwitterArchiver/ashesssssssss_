@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2125900226536103993",
+    "created_at": "2026-11-26T10:31:25.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T11:31:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125900226536103993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2107526195319652352",
+          "start": 3,
+          "username": "huasuwk8964"
+        },
+        {
+          "end": 32,
+          "id": "1908794052973084672",
+          "start": 17,
+          "username": "ashesssssssss_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125900226536103993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125863170589982899",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huasuwk8964: @ashesssssssss_ 喵呜~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2125900226536103993",
+        "created_at": "2026-11-26T10:31:25.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:31:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125900226536103993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2107526195319652352",
+              "start": 3,
+              "username": "huasuwk8964"
+            },
+            {
+              "end": 32,
+              "id": "1908794052973084672",
+              "start": 17,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125900226536103993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125863170589982899",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huasuwk8964: @ashesssssssss_ 喵呜~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107526195319652352",
+        "conversation_id": "2125835061593530546",
+        "created_at": "2026-11-26T08:04:11.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:04:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125863170589982899"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125863170589982899",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125858897110122929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 喵呜~"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2125900226536103993",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 286,
+          "like_count": 10172,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1513
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T17:41:16.000Z",
+        "description": "潮水升上云幕弥漫人间的相遇，哪怕注定不会圆满也要继续。\n赛博日记本/思考分析/base金融/国际政治/量化统计/宏观经济/赛博乞讨中，喜欢可以赞助我学术研究吃饭喵🚪30喵可以加任意常见社交媒体",
+        "id": "2107526195319652352",
+        "is_identity_verified": false,
+        "location": "虚幻天国",
+        "most_recent_tweet_id": "2125864859221020863",
+        "name": "huasu",
+        "pinned_tweet_id": "2124459388308177049",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107526195319652352/1794551460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121128556285861888/XaOEM1Mk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 200,
+          "like_count": 1967,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 699
+        },
+        "url": "",
+        "username": "huasuwk8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

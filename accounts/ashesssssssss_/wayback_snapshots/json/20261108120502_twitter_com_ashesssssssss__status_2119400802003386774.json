@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2119065593139892500",
+    "created_at": "2026-11-08T12:05:02.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:05:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119400802003386774"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1521542833072660484",
+          "start": 0,
+          "username": "yuric_ori"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119400802003386774",
+    "in_reply_to_user_id": "1521542833072660484",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119065593139892500",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuric_ori 草鱼区你们赢了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2034,
+        "media_key": "3_2119065567915364352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhu6B9bUAAU0CO.jpg",
+        "width": 1218
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2119065593139892500",
+        "created_at": "2026-11-08T12:05:02.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:05:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119400802003386774"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1521542833072660484",
+              "start": 0,
+              "username": "yuric_ori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119400802003386774",
+        "in_reply_to_user_id": "1521542833072660484",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119065593139892500",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuric_ori 草鱼区你们赢了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119065567915364352"
+          ]
+        },
+        "author_id": "1521542833072660484",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119065593139892500",
+        "created_at": "2026-11-07T13:53:02.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:53:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119065593139892500"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iY0pbEmNMF",
+              "end": 42,
+              "expanded_url": "https://x.com/yuric_ori/status/2119065593139892500/photo/1",
+              "media_key": "3_2119065567915364352",
+              "start": 19,
+              "url": "https://t.co/iY0pbEmNMF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119065593139892500",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119065567915364352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 108,
+          "impression_count": 31559,
+          "like_count": 386,
+          "quote_count": 1,
+          "reply_count": 35,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "最担心的事情还是发生了，大肥鱼黄油🥵 https://t.co/iY0pbEmNMF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2119400802003386774",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 244,
+          "like_count": 8318,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1250
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-03T17:31:11.000Z",
+        "description": "沃叫欲礼 | 梗图趣事 | 文案收集者 | fufu死忠粉 |",
+        "id": "1521542833072660484",
+        "is_identity_verified": false,
+        "location": "地球Online",
+        "most_recent_tweet_id": "2119399519343526294",
+        "name": "欲礼",
+        "pinned_tweet_id": "2104053346407788755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1521542833072660484/1788852171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098271914645164032/eaw5aYid_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4905,
+          "following_count": 2017,
+          "like_count": 948,
+          "listed_count": 6,
+          "media_count": 432,
+          "tweet_count": 1344
+        },
+        "url": "",
+        "username": "yuric_ori",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

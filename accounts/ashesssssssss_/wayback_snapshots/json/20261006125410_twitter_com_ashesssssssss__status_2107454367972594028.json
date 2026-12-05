@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2107431256262934773",
+    "created_at": "2026-10-06T12:54:10.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T13:54:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107454367972594028"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2066629255577182208",
+          "start": 0,
+          "username": "Antares04_64"
+        },
+        {
+          "end": 23,
+          "id": "2032464170806120448",
+          "start": 14,
+          "username": "198964aa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107454367972594028",
+    "in_reply_to_user_id": "2066629255577182208",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107431256262934773",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Antares04_64 @198964aa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1543,
+        "media_key": "3_2107431238541901824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8Zi7naAAAsTS3.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2107431256262934773",
+        "created_at": "2026-10-06T12:54:10.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:54:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107454367972594028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2066629255577182208",
+              "start": 0,
+              "username": "Antares04_64"
+            },
+            {
+              "end": 23,
+              "id": "2032464170806120448",
+              "start": 14,
+              "username": "198964aa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107454367972594028",
+        "in_reply_to_user_id": "2066629255577182208",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107431256262934773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Antares04_64 @198964aa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107431238541901824"
+          ]
+        },
+        "author_id": "2066629255577182208",
+        "conversation_id": "2107431256262934773",
+        "created_at": "2026-10-06T11:22:20.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:22:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107431256262934773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hYCntaz0jc",
+              "end": 30,
+              "expanded_url": "https://x.com/Antares04_64/status/2107431256262934773/photo/1",
+              "media_key": "3_2107431238541901824",
+              "start": 7,
+              "url": "https://t.co/hYCntaz0jc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107431256262934773",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107431238541901824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谁来了😭！? https://t.co/hYCntaz0jc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n\"他们相信天堂是有的，可以实现的，但在现世界与那天堂的中间隔着一座海，一座血污海。人类泅得过这血海，才能登彼岸——他们决定先实现那血海。\"",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2107454367972594028",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089987931306131456/w8RjakEN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 176,
+          "like_count": 4298,
+          "listed_count": 0,
+          "media_count": 54,
+          "tweet_count": 634
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T21:10:54.000Z",
+        "description": "你好,你可以叫我煜或者04/ODer💊/双相/记忆力很差/自伤/生产日期：2010.9.8♂/正在学习药理学🧬/非必要不建证🏳️/喜欢同类看见会直接回/不支持引导自残嗑药❗/欢迎私信互fo喵/病娇控制狂😥\n(这里是煜4.0)    提问箱↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "valence.top/ask/guw8bfpfa",
+                "end": 23,
+                "expanded_url": "https://valence.top/ask/guw8bfpfa",
+                "start": 0,
+                "url": "https://t.co/fQaT7HG38u"
+              }
+            ]
+          }
+        },
+        "id": "2066629255577182208",
+        "is_identity_verified": false,
+        "location": "＃心宿二",
+        "most_recent_tweet_id": "2107431256262934773",
+        "name": "煜",
+        "pinned_tweet_id": "2101331999436980589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066629255577182208/1790380516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066633487910866944/1KdcHk1w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 59,
+          "like_count": 948,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 514
+        },
+        "url": "https://t.co/fQaT7HG38u",
+        "username": "Antares04_64",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-13T14:30:25.000Z",
+        "description": "溫良社民 挺跨挺同 希望對所有人都可以很友好 喜歡交友 资产阶级自由化男娘（很喜欢很喜欢赵紫阳）",
+        "id": "2032464170806120448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107451235792220243",
+        "name": "男娘邓小平🇭🇰🏳️‍🌈🏳️‍⚧️🇹🇼🍥",
+        "pinned_tweet_id": "2092993518696562907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032464170806120448/1789164621",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106291896578641920/8IT3WyCp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 497,
+          "following_count": 395,
+          "like_count": 830,
+          "listed_count": 1,
+          "media_count": 40,
+          "tweet_count": 1491
+        },
+        "url": "",
+        "username": "198964aa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

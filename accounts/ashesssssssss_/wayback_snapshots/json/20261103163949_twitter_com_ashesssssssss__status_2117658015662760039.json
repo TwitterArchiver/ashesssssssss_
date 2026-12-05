@@ -1,0 +1,193 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2117658015662760039",
+    "created_at": "2026-11-03T16:39:49.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T17:39:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117658015662760039"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ashesssssssss_…",
+          "end": 131,
+          "expanded_url": "https://twitter.com/ashesssssssss_/status/2117657905256382897",
+          "start": 108,
+          "url": "https://t.co/BzixKyJdxk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117658015662760039",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117657905256382897",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "表面上单纯天真，实际上圆滑通透。你不可能算计得了我，因为从一开始你就被我布局了。我是棋手，而你只是棋子，若你违逆我，你会知道什么是残酷和黑暗。我从来不缺雷霆手段也不缺菩萨心肠，我心中有佛也有魔，但我把魔深深的封印起 https://t.co/BzixKyJdxk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2117658015662760039",
+        "created_at": "2026-11-03T16:39:49.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:39:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117658015662760039"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ashesssssssss_…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/ashesssssssss_/status/2117657905256382897",
+              "start": 108,
+              "url": "https://t.co/BzixKyJdxk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117658015662760039",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117657905256382897",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "表面上单纯天真，实际上圆滑通透。你不可能算计得了我，因为从一开始你就被我布局了。我是棋手，而你只是棋子，若你违逆我，你会知道什么是残酷和黑暗。我从来不缺雷霆手段也不缺菩萨心肠，我心中有佛也有魔，但我把魔深深的封印起 https://t.co/BzixKyJdxk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2117657905256382897",
+        "created_at": "2026-11-03T16:39:23.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:39:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117657905256382897"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117657905256382897",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉跟我差不多，表面上懒散随和，跟众人打成一片，但实际上走一步算十步，心思缜密远超同龄人，他们也不会想到，平日里跟他们嘻嘻哈哈的我，私下里早已和他们不是一个世界了呵呵…我就是这样的人，平时可以和你开玩笑非常随和，但是如果你触碰我的逆鳞我就会让你知道什么是真正的黑暗这种就是童脸狼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2117658015662760039",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 232,
+          "like_count": 7621,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 1128
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

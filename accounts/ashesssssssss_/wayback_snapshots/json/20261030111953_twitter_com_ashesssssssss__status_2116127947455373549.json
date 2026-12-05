@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2116127947455373549",
+    "created_at": "2026-10-30T11:19:53.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T12:19:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116127947455373549"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2084348098223190017",
+          "start": 3,
+          "username": "jiangmobei7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116127947455373549",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115775320716644653",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiangmobei7: 操你妈老子是来x上看黄片，发鸡吧照的，不是让你们这群反革命在这里骂我们伟大领袖毛主席的，你们这群反贼等着我去公安局给你们通通举报了吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2116127947455373549",
+        "created_at": "2026-10-30T11:19:53.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T12:19:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116127947455373549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2084348098223190017",
+              "start": 3,
+              "username": "jiangmobei7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116127947455373549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115775320716644653",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiangmobei7: 操你妈老子是来x上看黄片，发鸡吧照的，不是让你们这群反革命在这里骂我们伟大领袖毛主席的，你们这群反贼等着我去公安局给你们通通举报了吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084348098223190017",
+        "conversation_id": "2115775320716644653",
+        "created_at": "2026-10-29T11:58:40.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T12:58:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115775320716644653"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115775320716644653",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 10372,
+          "like_count": 165,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "操你妈老子是来x上看黄片，发鸡吧照的，不是让你们这群反革命在这里骂我们伟大领袖毛主席的，你们这群反贼等着我去公安局给你们通通举报了吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2116127947455373549",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 216,
+          "like_count": 7169,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 1030
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-03T18:38:50.000Z",
+        "description": "中共中央总书记\n中华人民共和国主席\n中央军事委员会主席\n中共中央政治局常委\n中央全面深化改革委员会主任\n中央国家安全委员会主任\n中央财经委员会主任\n中央外事工作委员会主任\n中央审计委员会主任\n中央机构编制委员会主任\n中央网络安全和信息化委员会主任\n中央军民融合发展委员会主任\n国家安全委员会主席\n国家发展战略委员会主任",
+        "id": "2084348098223190017",
+        "is_identity_verified": false,
+        "location": "中南海-习近平卧室",
+        "most_recent_tweet_id": "2116024692536643887",
+        "name": "李强-中共中央总书记-国家主席-第二十一届全国人民代表大会政治局常委-中央军委主席",
+        "pinned_tweet_id": "2106697376471646337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084348098223190017/1791397897",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106660693512691712/zSoamgyN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1453,
+          "following_count": 330,
+          "like_count": 1302,
+          "listed_count": 1,
+          "media_count": 73,
+          "tweet_count": 884
+        },
+        "url": "",
+        "username": "jiangmobei7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

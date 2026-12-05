@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127270639811670016"
+      ],
+      "media_source_tweet_id": [
+        "2127270644559867988"
+      ]
+    },
+    "author_id": "1908794052973084672",
+    "conversation_id": "2127506386045255841",
+    "created_at": "2026-11-30T20:53:44.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T21:53:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127506386045255841"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1984971479210229760",
+          "start": 3,
+          "username": "yotamadkilla"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G68jaG95rO",
+          "end": 131,
+          "expanded_url": "https://x.com/yotamadkilla/status/2127270644559867988/photo/1",
+          "media_key": "3_2127270639811670016",
+          "start": 108,
+          "url": "https://t.co/G68jaG95rO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127506386045255841",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127270639811670016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127270644559867988",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yotamadkilla: 出于某种不知道是恐同还是觉得自己要够man的原因 非常多人很难和同性那么交心 导致把绝大多数情感都完全投射在异性身上 偶尔变种成诡异的性压抑\n\n以及这个是我一年前在路上发现的马桶 https://t.co/G68jaG95rO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2127270639811670016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWVYEsXsAAwuJ5.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127270639811670016"
+          ],
+          "media_source_tweet_id": [
+            "2127270644559867988"
+          ]
+        },
+        "author_id": "1908794052973084672",
+        "conversation_id": "2127506386045255841",
+        "created_at": "2026-11-30T20:53:44.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T21:53:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127506386045255841"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1984971479210229760",
+              "start": 3,
+              "username": "yotamadkilla"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G68jaG95rO",
+              "end": 131,
+              "expanded_url": "https://x.com/yotamadkilla/status/2127270644559867988/photo/1",
+              "media_key": "3_2127270639811670016",
+              "start": 108,
+              "url": "https://t.co/G68jaG95rO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127506386045255841",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127270639811670016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127270644559867988",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yotamadkilla: 出于某种不知道是恐同还是觉得自己要够man的原因 非常多人很难和同性那么交心 导致把绝大多数情感都完全投射在异性身上 偶尔变种成诡异的性压抑\n\n以及这个是我一年前在路上发现的马桶 https://t.co/G68jaG95rO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127270639811670016"
+          ]
+        },
+        "author_id": "1984971479210229760",
+        "conversation_id": "2127270644559867988",
+        "created_at": "2026-11-30T05:16:59.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127270644559867988"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G68jaG95rO",
+              "end": 113,
+              "expanded_url": "https://x.com/yotamadkilla/status/2127270644559867988/photo/1",
+              "media_key": "3_2127270639811670016",
+              "start": 90,
+              "url": "https://t.co/G68jaG95rO"
+            },
+            {
+              "display_url": "x.com/ramenlover002/…",
+              "end": 137,
+              "expanded_url": "https://twitter.com/ramenlover002/status/2126851948804485270",
+              "start": 114,
+              "url": "https://t.co/wCyq6gxR35"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127270644559867988",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127270639811670016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 137,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126851948804485270",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "出于某种不知道是恐同还是觉得自己要够man的原因 非常多人很难和同性那么交心 导致把绝大多数情感都完全投射在异性身上 偶尔变种成诡异的性压抑\n\n以及这个是我一年前在路上发现的马桶 https://t.co/G68jaG95rO https://t.co/wCyq6gxR35"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2127506386045255841",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 303,
+          "like_count": 10615,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1604
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-02T13:11:14.000Z",
+        "description": "罕见",
+        "id": "1984971479210229760",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2127506108294312177",
+        "name": "錯乱する電波番茄",
+        "pinned_tweet_id": "2123241859119984682",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984971479210229760/1794952185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122809397151748096/RlwQRMVf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 702,
+          "like_count": 90086,
+          "listed_count": 1,
+          "media_count": 711,
+          "tweet_count": 19021
+        },
+        "url": "",
+        "username": "yotamadkilla",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

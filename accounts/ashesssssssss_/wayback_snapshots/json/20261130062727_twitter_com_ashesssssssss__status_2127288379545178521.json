@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2127261363038998877",
+    "created_at": "2026-11-30T06:27:27.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T07:27:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127288379545178521"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1433776497609908224",
+          "start": 0,
+          "username": "shiyhola"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127288379545178521",
+    "in_reply_to_user_id": "1433776497609908224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127261363038998877",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shiyhola 我去粉的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1792,
+        "media_key": "3_2127261342595993600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWM653a0AAaNLZ.jpg",
+        "width": 828
+      },
+      {
+        "height": 1512,
+        "media_key": "3_2127261342612795394",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWM657bMAIzozA.jpg",
+        "width": 743
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2127261363038998877",
+        "created_at": "2026-11-30T06:27:27.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:27:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127288379545178521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1433776497609908224",
+              "start": 0,
+              "username": "shiyhola"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127288379545178521",
+        "in_reply_to_user_id": "1433776497609908224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127261363038998877",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shiyhola 我去粉的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127261342595993600",
+            "3_2127261342612795394"
+          ]
+        },
+        "author_id": "1433776497609908224",
+        "conversation_id": "2127261363038998877",
+        "created_at": "2026-11-30T04:40:06.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T05:40:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127261363038998877"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Co5HndO9vQ",
+              "end": 54,
+              "expanded_url": "https://x.com/shiyhola/status/2127261363038998877/photo/1",
+              "media_key": "3_2127261342595993600",
+              "start": 31,
+              "url": "https://t.co/Co5HndO9vQ"
+            },
+            {
+              "display_url": "pic.x.com/Co5HndO9vQ",
+              "end": 54,
+              "expanded_url": "https://x.com/shiyhola/status/2127261363038998877/photo/2",
+              "media_key": "3_2127261342612795394",
+              "start": 31,
+              "url": "https://t.co/Co5HndO9vQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127261363038998877",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127261342595993600"
+          },
+          {
+            "media_key": "3_2127261342612795394"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊 ？兄弟们这是我打了一针环戊睾酮的状态真的很像dsd吗？。 https://t.co/Co5HndO9vQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2127288379545178521",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243,
+          "following_count": 300,
+          "like_count": 10499,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1592
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-03T12:59:04.000Z",
+        "description": "低认知人群 跨性别 男的 上网用的号没事上来b两句 我叫w一串字母爱党爱国 互fo欢迎 \n@x1wtgywb ⬅️ME",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 45,
+                "username": "x1wtgywb"
+              }
+            ]
+          }
+        },
+        "id": "1433776497609908224",
+        "is_identity_verified": false,
+        "location": "棺材",
+        "most_recent_tweet_id": "2127281091698676218",
+        "name": "x1",
+        "pinned_tweet_id": "2126027875220640227",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1433776497609908224/1795172409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126588958708801537/GLm5ZMCB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 1116,
+          "like_count": 7944,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 2293
+        },
+        "url": "",
+        "username": "shiyhola",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

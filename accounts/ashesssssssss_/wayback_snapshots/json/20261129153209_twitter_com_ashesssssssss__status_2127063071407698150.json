@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2126744646885822955",
+    "created_at": "2026-11-29T15:32:09.000Z",
+    "display_text_range": [
+      27,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:32:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127063071407698150"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1803609911215136769",
+          "start": 0,
+          "username": "pDwIj6gMsi50560"
+        },
+        {
+          "end": 26,
+          "id": "2099746026643173376",
+          "start": 17,
+          "username": "Mokoka_x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127063071407698150",
+    "in_reply_to_user_id": "1803609911215136769",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126968852403925305",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pDwIj6gMsi50560 @Mokoka_x 你们这里谁叫麦耶"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2126744646885822955",
+        "created_at": "2026-11-29T15:32:09.000Z",
+        "display_text_range": [
+          27,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:32:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127063071407698150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1803609911215136769",
+              "start": 0,
+              "username": "pDwIj6gMsi50560"
+            },
+            {
+              "end": 26,
+              "id": "2099746026643173376",
+              "start": 17,
+              "username": "Mokoka_x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127063071407698150",
+        "in_reply_to_user_id": "1803609911215136769",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126968852403925305",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pDwIj6gMsi50560 @Mokoka_x 你们这里谁叫麦耶"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1803609911215136769",
+        "conversation_id": "2126744646885822955",
+        "created_at": "2026-11-29T09:17:46.000Z",
+        "display_text_range": [
+          10,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:17:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126968852403925305"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2099746026643173376",
+              "start": 0,
+              "username": "Mokoka_x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126968852403925305",
+        "in_reply_to_user_id": "2099746026643173376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1265,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126744646885822955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mokoka_x 戈林智商如果真那么高的话，就不会做出那么蠢的事情来，导致不列颠空战，德国空军损失惨重"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2127063071407698150",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 300,
+          "like_count": 10424,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1582
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-20T02:05:02.000Z",
+        "description": "永安夜港运营组成员，前Mediwiki药物百科编辑组成员，旧账号已死 @H061207Wjh   转生为新账号\n平平无奇的心理学大二地雷妹   中心协四级心理咨询师  省心理咨询师协会心理咨询师    偏好：药理/心理学/文学/精神病学/见证   有需要的可以随时私我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 35,
+                "username": "H061207Wjh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubake.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubake.ca",
+                "start": 0,
+                "url": "https://t.co/H8EOJUYOCt"
+              }
+            ]
+          }
+        },
+        "id": "1803609911215136769",
+        "is_identity_verified": false,
+        "location": "夜之城 荒坂塔",
+        "most_recent_tweet_id": "2126968852403925305",
+        "name": "Lucy",
+        "pinned_tweet_id": "2119588537502978189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1803609911215136769/1792322428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089636383820517376/ieT1CZDf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 471,
+          "following_count": 415,
+          "like_count": 306,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 459
+        },
+        "url": "https://t.co/H8EOJUYOCt",
+        "username": "pDwIj6gMsi50560",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T06:25:36.000Z",
+        "description": "过去的 准确率大于9%\n未来的 准确率大于7%\n10 2 11 18 25 1 11",
+        "id": "2099746026643173376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127062043723243987",
+        "name": "Mokoka",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099746026643173376/1793109246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114311462672072704/Si4_NU-O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10184,
+          "following_count": 6917,
+          "like_count": 3766,
+          "listed_count": 6,
+          "media_count": 154,
+          "tweet_count": 2796
+        },
+        "url": "",
+        "username": "Mokoka_x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2119053858353840483",
+    "created_at": "2026-11-07T20:57:38.000Z",
+    "display_text_range": [
+      9,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T21:57:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119172448012620007"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2097603126396379136",
+          "start": 0,
+          "username": "LWE9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119172448012620007",
+    "in_reply_to_user_id": "2097603126396379136",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119053858353840483",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LWE9178 哈基米是第一个被哈基米的，对他的哈吉也是最残酷的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1058,
+        "media_key": "3_2119053845800308736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhkPtraUAAs_Md.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2119053858353840483",
+        "created_at": "2026-11-07T20:57:38.000Z",
+        "display_text_range": [
+          9,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T21:57:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119172448012620007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2097603126396379136",
+              "start": 0,
+              "username": "LWE9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119172448012620007",
+        "in_reply_to_user_id": "2097603126396379136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119053858353840483",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LWE9178 哈基米是第一个被哈基米的，对他的哈吉也是最残酷的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119053845800308736"
+          ]
+        },
+        "author_id": "2097603126396379136",
+        "conversation_id": "2119053858353840483",
+        "created_at": "2026-11-07T13:06:24.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119053858353840483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ougp3k3qja",
+              "end": 34,
+              "expanded_url": "https://x.com/LWE9178/status/2119053858353840483/photo/1",
+              "media_key": "3_2119053845800308736",
+              "start": 11,
+              "url": "https://t.co/Ougp3k3qja"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119053858353840483",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119053845800308736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1248,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我TM是来开会的！😡 https://t.co/Ougp3k3qja"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2119172448012620007",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 242,
+          "like_count": 8172,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 1237
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-09T08:30:13.000Z",
+        "description": "因为毛不易，所以王一搏｜小王开动脑筋励志做X自媒体大V｜粉红和🐸别来沾边，请你屏蔽我｜爱平TV｜✨AI·美股·港卡·币安·量化交易·高认知✨",
+        "id": "2097603126396379136",
+        "is_identity_verified": false,
+        "location": "上海工人革命造反总司令部",
+        "most_recent_tweet_id": "2119053934899732741",
+        "name": "王洪文",
+        "pinned_tweet_id": "2110554778694803602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097603126396379136/1791534554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108474625579782144/kxJXnmJ7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2142,
+          "following_count": 1784,
+          "like_count": 1423,
+          "listed_count": 1,
+          "media_count": 123,
+          "tweet_count": 856
+        },
+        "url": "",
+        "username": "LWE9178",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

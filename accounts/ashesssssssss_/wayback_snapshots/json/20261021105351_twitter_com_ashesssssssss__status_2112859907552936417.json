@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2112859907552936417",
+    "created_at": "2026-10-21T10:53:51.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T11:53:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112859907552936417"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/C103ofsixteen/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/C103ofsixteen/status/2112859263152603229",
+          "start": 5,
+          "url": "https://t.co/GfXuOVRhBM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112859907552936417",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112859263152603229",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "人有所操 https://t.co/GfXuOVRhBM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2112859907552936417",
+        "created_at": "2026-10-21T10:53:51.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112859907552936417"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/C103ofsixteen/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/C103ofsixteen/status/2112859263152603229",
+              "start": 5,
+              "url": "https://t.co/GfXuOVRhBM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112859907552936417",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112859263152603229",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "人有所操 https://t.co/GfXuOVRhBM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1829502489227575296",
+        "conversation_id": "2112859263152603229",
+        "created_at": "2026-10-21T10:51:18.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:51:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112859263152603229"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112859263152603229",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人生的目的在于操心爱的人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2112859907552936417",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 206,
+          "like_count": 6194,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 909
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-30T12:52:50.000Z",
+        "description": "Lost Media  |🏳️‍⚧️ |Little @CatgirlMonhrx5 | \n自我介绍，打不开就关梯子👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 27,
+                "username": "CatgirlMonhrx5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "miamiamao.netlify.app",
+                "end": 23,
+                "expanded_url": "https://miamiamao.netlify.app",
+                "start": 0,
+                "url": "https://t.co/gq0Vxo4fJe"
+              }
+            ]
+          }
+        },
+        "id": "1829502489227575296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112859263152603229",
+        "name": "僧夏猫修🏳️‍⚧️🍥💫",
+        "pinned_tweet_id": "2083938434360459319",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1829502489227575296/1788629853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112587736389652482/sfH71Th1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2075,
+          "following_count": 990,
+          "like_count": 7960,
+          "listed_count": 5,
+          "media_count": 2669,
+          "tweet_count": 6952
+        },
+        "url": "https://t.co/gq0Vxo4fJe",
+        "username": "C103ofsixteen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

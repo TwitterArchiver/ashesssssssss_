@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108976940120236032"
+      ]
+    },
+    "author_id": "1908794052973084672",
+    "conversation_id": "2108976951700680767",
+    "created_at": "2026-10-10T17:44:22.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T18:44:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108976951700680767"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eHpezV67mO",
+          "end": 37,
+          "expanded_url": "https://x.com/ashesssssssss_/status/2108976951700680767/photo/1",
+          "media_key": "3_2108976940120236032",
+          "start": 14,
+          "url": "https://t.co/eHpezV67mO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108976951700680767",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108976940120236032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "枪法直线下降\n算了随便玩吧 https://t.co/eHpezV67mO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 626,
+        "media_key": "3_2108976940120236032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSXWmtbYAA-NUv.jpg",
+        "width": 667
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108976940120236032"
+          ]
+        },
+        "author_id": "1908794052973084672",
+        "conversation_id": "2108976951700680767",
+        "created_at": "2026-10-10T17:44:22.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:44:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108976951700680767"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eHpezV67mO",
+              "end": 37,
+              "expanded_url": "https://x.com/ashesssssssss_/status/2108976951700680767/photo/1",
+              "media_key": "3_2108976940120236032",
+              "start": 14,
+              "url": "https://t.co/eHpezV67mO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108976951700680767",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108976940120236032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "枪法直线下降\n算了随便玩吧 https://t.co/eHpezV67mO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2108976951700680767",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089987931306131456/w8RjakEN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157,
+          "following_count": 187,
+          "like_count": 4745,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 666
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

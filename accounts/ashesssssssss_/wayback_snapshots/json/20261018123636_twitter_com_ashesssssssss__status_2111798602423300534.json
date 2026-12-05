@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2111745200431456634",
+    "created_at": "2026-10-18T12:36:36.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T13:36:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111798602423300534"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2085173242814451712",
+          "start": 0,
+          "username": "yuda4_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111798602423300534",
+    "in_reply_to_user_id": "2085173242814451712",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111745200431456634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuda4_8964 不知道"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3200,
+        "media_key": "3_2111745162531803137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5tCWzbkAEqIrG.jpg",
+        "width": 2000
+      },
+      {
+        "height": 3200,
+        "media_key": "3_2111745172136677376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5tC6laUAAbR9D.jpg",
+        "width": 2000
+      },
+      {
+        "height": 3200,
+        "media_key": "3_2111745181510926336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5tDdgaAAANn7z.jpg",
+        "width": 2000
+      },
+      {
+        "height": 3200,
+        "media_key": "3_2111745190981681153",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5tEAyaQAE_CEv.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2111745200431456634",
+        "created_at": "2026-10-18T12:36:36.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T13:36:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111798602423300534"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2085173242814451712",
+              "start": 0,
+              "username": "yuda4_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111798602423300534",
+        "in_reply_to_user_id": "2085173242814451712",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111745200431456634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuda4_8964 不知道"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111745162531803137",
+            "3_2111745172136677376",
+            "3_2111745181510926336",
+            "3_2111745190981681153"
+          ]
+        },
+        "author_id": "2085173242814451712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111745200431456634",
+        "created_at": "2026-10-18T09:04:24.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:04:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111745200431456634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SI0xIzqWue",
+              "end": 95,
+              "expanded_url": "https://x.com/yuda4_8964/status/2111745200431456634/photo/1",
+              "media_key": "3_2111745162531803137",
+              "start": 72,
+              "url": "https://t.co/SI0xIzqWue"
+            },
+            {
+              "display_url": "pic.x.com/SI0xIzqWue",
+              "end": 95,
+              "expanded_url": "https://x.com/yuda4_8964/status/2111745200431456634/photo/1",
+              "media_key": "3_2111745172136677376",
+              "start": 72,
+              "url": "https://t.co/SI0xIzqWue"
+            },
+            {
+              "display_url": "pic.x.com/SI0xIzqWue",
+              "end": 95,
+              "expanded_url": "https://x.com/yuda4_8964/status/2111745200431456634/photo/1",
+              "media_key": "3_2111745181510926336",
+              "start": 72,
+              "url": "https://t.co/SI0xIzqWue"
+            },
+            {
+              "display_url": "pic.x.com/SI0xIzqWue",
+              "end": 95,
+              "expanded_url": "https://x.com/yuda4_8964/status/2111745200431456634/photo/1",
+              "media_key": "3_2111745190981681153",
+              "start": 72,
+              "url": "https://t.co/SI0xIzqWue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111745200431456634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111745162531803137"
+          },
+          {
+            "media_key": "3_2111745172136677376"
+          },
+          {
+            "media_key": "3_2111745181510926336"
+          },
+          {
+            "media_key": "3_2111745190981681153"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 798,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这种戾气重的，只会查豆包，发司缝表情包的，玩小红书第五魔怔逼的esu狗，前几天还聊一些墙内不能聊的东西把一个管理给吓退了，进群的意义到底是什么 https://t.co/SI0xIzqWue"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2111798602423300534",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 199,
+          "like_count": 5863,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 853
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T01:20:17.000Z",
+        "description": "玉大 he/him 💊 都会回除了无内容 @yuda3_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "yuda3_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda21436",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda21436",
+                "start": 0,
+                "url": "https://t.co/QEGYX96Exs"
+              }
+            ]
+          }
+        },
+        "id": "2085173242814451712",
+        "is_identity_verified": false,
+        "location": "你家",
+        "most_recent_tweet_id": "2111792193535115668",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(4.0)",
+        "pinned_tweet_id": "2110365939908939885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085173242814451712/1790836439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085174857097150464/Dke2R4rR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 307,
+          "like_count": 21901,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 1016
+        },
+        "url": "https://t.co/QEGYX96Exs",
+        "username": "yuda4_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

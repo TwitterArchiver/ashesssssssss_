@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2111052022258749565",
+    "created_at": "2026-10-16T15:04:02.000Z",
+    "display_text_range": [
+      23,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T16:04:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111110926284013633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2074049976204935168",
+          "start": 0,
+          "username": "wrtwrtqeif"
+        },
+        {
+          "end": 22,
+          "id": "2056547558462480384",
+          "start": 12,
+          "username": "Aliestria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111110926284013633",
+    "in_reply_to_user_id": "2074049976204935168",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111065763864092833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wrtwrtqeif @Aliestria 串子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2111052022258749565",
+        "created_at": "2026-10-16T15:04:02.000Z",
+        "display_text_range": [
+          23,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:04:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111110926284013633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2074049976204935168",
+              "start": 0,
+              "username": "wrtwrtqeif"
+            },
+            {
+              "end": 22,
+              "id": "2056547558462480384",
+              "start": 12,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111110926284013633",
+        "in_reply_to_user_id": "2074049976204935168",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111065763864092833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wrtwrtqeif @Aliestria 串子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074049976204935168",
+        "conversation_id": "2111052022258749565",
+        "created_at": "2026-10-16T12:04:34.000Z",
+        "display_text_range": [
+          11,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:04:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111065763864092833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2056547558462480384",
+              "start": 0,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111065763864092833",
+        "in_reply_to_user_id": "2056547558462480384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111052022258749565",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aliestria 我真的绷不住了，什么人可以这么中二，我三年级的时候就不玩这个了，我的脚趾都快抠出芭比城堡来了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2111110926284013633",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111103815386890240/Z0LBuFSX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 194,
+          "like_count": 5508,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 796
+        },
+        "url": "",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T08:37:55.000Z",
+        "description": "郑重通知 此号是故意发布负面、低脂、恶俗、反人类言论的账号 所有内容均为了取悦自己 并通过推文的形式强行影响他人心智 如果在读了我的言论后发现有出现生理性不适等症状那恭喜你 你怀了我的孩子（不要把我的言论截图搬运到墙内）",
+        "id": "2074049976204935168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111103303484318028",
+        "name": "wrt",
+        "pinned_tweet_id": "2108231800816635946",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074049976204935168/1789290152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098055588043468800/5GJ75etg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 218,
+          "like_count": 1335,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 1120
+        },
+        "url": "",
+        "username": "wrtwrtqeif",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-19T01:28:57.000Z",
+        "description": "反跨跨女，顺性别药娘，跨畜制裁者\nY染厌恶，SRY基因厌恶，X染至上，反堕胎\n右翼保守派新教徒✟，坚定的资本主义战士\nAfd/祖国党/​☭⃠/动保🌱/精神雅利安人/素食者\n法兰西⚜️王室复辟，血统论&优生学支持者\n如果你屏蔽我，那么就是我赢了/ 分身:@Aliesmaria\n地狱的烈焰不熄，因至高的审判从未止息",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 137,
+                "start": 126,
+                "username": "Aliesmaria"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Aliestria",
+                "end": 23,
+                "expanded_url": "http://t.me/Aliestria",
+                "start": 0,
+                "url": "https://t.co/UTWrj83veE"
+              }
+            ]
+          }
+        },
+        "id": "2056547558462480384",
+        "is_identity_verified": true,
+        "location": "炼狱山",
+        "most_recent_tweet_id": "2111100137170927863",
+        "name": "𝓐𝓵𝓲𝓮𝓼",
+        "pinned_tweet_id": "2104769608037360024",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056547558462480384/1790674271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102785411970199552/j6gsdx_u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 822,
+          "like_count": 990,
+          "listed_count": 2,
+          "media_count": 51,
+          "tweet_count": 686
+        },
+        "url": "https://t.co/UTWrj83veE",
+        "username": "Aliestria",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2117651865609576667",
+    "created_at": "2026-11-03T16:15:23.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T17:15:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117651865609576667"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "NGL: Anonymous Q&A",
+          "display_url": "ngl.link/sheep60741",
+          "end": 27,
+          "expanded_url": "https://ngl.link/sheep60741",
+          "images": [
+            {
+              "height": 785,
+              "url": "https://pbs.twimg.com/news_img/2108954582856667136/SSZuB1-t?format=jpg&name=orig",
+              "width": 1500
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2108954582856667136/SSZuB1-t?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 4,
+          "status": 200,
+          "title": "@sheep: Send me anonymous messages!",
+          "unwound_url": "https://ngl.link/sheep60741",
+          "url": "https://t.co/O6H501ODUj"
+        },
+        {
+          "display_url": "x.com/zhiyeranxi/sta…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/zhiyeranxi/status/2117520567498858629",
+          "start": 28,
+          "url": "https://t.co/vWfliYd97H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117651865609576667",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117520567498858629",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也要玩https://t.co/O6H501ODUj https://t.co/vWfliYd97H"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1966,
+        "media_key": "3_2117520546011496448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLxt62bQAAhSrQ.jpg",
+        "width": 1091
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2117651865609576667",
+        "created_at": "2026-11-03T16:15:23.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:15:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117651865609576667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/sheep60741",
+              "end": 27,
+              "expanded_url": "https://ngl.link/sheep60741",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2108954582856667136/SSZuB1-t?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2108954582856667136/SSZuB1-t?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 4,
+              "status": 200,
+              "title": "@sheep: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/sheep60741",
+              "url": "https://t.co/O6H501ODUj"
+            },
+            {
+              "display_url": "x.com/zhiyeranxi/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/zhiyeranxi/status/2117520567498858629",
+              "start": 28,
+              "url": "https://t.co/vWfliYd97H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117651865609576667",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117520567498858629",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也要玩https://t.co/O6H501ODUj https://t.co/vWfliYd97H"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117520546011496448"
+          ]
+        },
+        "author_id": "2072699786336075776",
+        "conversation_id": "2117520567498858629",
+        "created_at": "2026-11-03T07:33:39.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T08:33:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117520567498858629"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tCytZIlGcm",
+              "end": 33,
+              "expanded_url": "https://x.com/zhiyeranxi/status/2117520567498858629/photo/1",
+              "media_key": "3_2117520546011496448",
+              "start": 10,
+              "url": "https://t.co/tCytZIlGcm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117520567498858629",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117520546011496448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 231,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "派出所自取，不用谢 https://t.co/tCytZIlGcm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "互fo谢谢喵",
+        "most_recent_tweet_id": "2117651865609576667",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 232,
+          "like_count": 7614,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 1122
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T15:14:29.000Z",
+        "description": "这是梦与幻的乐园 记录着虚幻的世界\n性格飘忽不定，坚定的悲剧爱好者\n负能量与正能量的集合体 预感到自己会在某个夏日结束前离开",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%A4%9C%E5%8…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E5%A4%9C%E5%87%AA%E6%B1%90%E6%9F%931",
+                "start": 0,
+                "url": "https://t.co/LtxUZ7iP7i"
+              }
+            ]
+          }
+        },
+        "id": "2072699786336075776",
+        "is_identity_verified": false,
+        "location": "Dream country",
+        "most_recent_tweet_id": "2117615613954941170",
+        "name": "凪夜柒汐",
+        "pinned_tweet_id": "2089578761566003548",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072699786336075776/1783005464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072700977178722304/RalLc1Iw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 363,
+          "like_count": 8305,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 1847
+        },
+        "url": "https://t.co/LtxUZ7iP7i",
+        "username": "zhiyeranxi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

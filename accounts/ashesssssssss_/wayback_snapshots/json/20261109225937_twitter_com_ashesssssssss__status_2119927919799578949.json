@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2119896750551105886",
+    "created_at": "2026-11-09T22:59:37.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T23:59:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119927919799578949"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1376002560948117507",
+          "start": 0,
+          "username": "redkgami"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119927919799578949",
+    "in_reply_to_user_id": "1376002560948117507",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119896750551105886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@redkgami 烷基八氮了（悲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2119896750551105886",
+        "created_at": "2026-11-09T22:59:37.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T23:59:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119927919799578949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1376002560948117507",
+              "start": 0,
+              "username": "redkgami"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119927919799578949",
+        "in_reply_to_user_id": "1376002560948117507",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119896750551105886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@redkgami 烷基八氮了（悲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1376002560948117507",
+        "conversation_id": "2119896750551105886",
+        "created_at": "2026-11-09T20:55:45.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T21:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119896750551105886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119896750551105886",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在我可以选的三个选项\n1某种醇2某种苷3某种烷\n我觉得3应该成功率高一点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2119927919799578949",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 242,
+          "like_count": 8388,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1267
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-28T02:46:00.000Z",
+        "description": "全职在家搞黑金 力金 死金 死核 金属核，好舒服呀🥰\n\n2007/07/08魔童降世\n顺女｜见证｜社民｜精神抱恙｜哥特lo\nadhd+asd｜文科弱（当然理科不强）｜前端\n\n喜欢重型 偷猴 以撒 泰拉 灾厄 欢迎找我玩\n友所有人（喷粪的除外）\n\n❌苞米 粉红 支黑 毛左 黄纳",
+        "id": "1376002560948117507",
+        "is_identity_verified": false,
+        "location": "乌鲁木齐中路",
+        "most_recent_tweet_id": "2119927277576437785",
+        "name": "L∞p Spinner",
+        "pinned_tweet_id": "2119290583428767997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1376002560948117507/1763748827",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1599379912581730304/ZQig8-L-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74,
+          "following_count": 155,
+          "like_count": 303,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 951
+        },
+        "url": "",
+        "username": "redkgami",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

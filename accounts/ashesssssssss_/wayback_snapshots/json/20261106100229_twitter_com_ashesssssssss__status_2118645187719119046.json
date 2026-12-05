@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2118613935737991584",
+    "created_at": "2026-11-06T10:02:29.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:02:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118645187719119046"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1696520356050444288",
+          "start": 0,
+          "username": "For_the_AIR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118645187719119046",
+    "in_reply_to_user_id": "1696520356050444288",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118613935737991584",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@For_the_AIR 🈶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 136,
+        "media_key": "3_2118613928859336704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbUJLXbAAAtlxF.jpg",
+        "width": 138
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2118613935737991584",
+        "created_at": "2026-11-06T10:02:29.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118645187719119046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1696520356050444288",
+              "start": 0,
+              "username": "For_the_AIR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118645187719119046",
+        "in_reply_to_user_id": "1696520356050444288",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118613935737991584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@For_the_AIR 🈶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118613928859336704"
+          ]
+        },
+        "author_id": "1696520356050444288",
+        "conversation_id": "2118613935737991584",
+        "created_at": "2026-11-06T07:58:18.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T08:58:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118613935737991584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y6G8Hl3nEz",
+              "end": 71,
+              "expanded_url": "https://x.com/For_the_AIR/status/2118613935737991584/photo/1",
+              "media_key": "3_2118613928859336704",
+              "start": 48,
+              "url": "https://t.co/y6G8Hl3nEz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118613935737991584",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118613928859336704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在大家听歌还有听《专辑》这个概念吗，我觉得听专辑能更能理解每首歌的定位\n有人推荐一些专辑吗） https://t.co/y6G8Hl3nEz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2118645187719119046",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2106427345112605139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116825337417924608/rZdSqoTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 242,
+          "like_count": 8018,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 1195
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-29T13:49:28.000Z",
+        "description": "Looking in everywhere（\n眠るのが好き…",
+        "id": "1696520356050444288",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118613935737991584",
+        "name": "A",
+        "pinned_tweet_id": "1948795855458500898",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696520356050444288/1764014039",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1739851588515291136/sun8z21A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 178,
+          "like_count": 11190,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 374
+        },
+        "url": "",
+        "username": "For_the_AIR",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
