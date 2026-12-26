@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2132696796791022058",
+    "created_at": "2026-12-15T21:17:53.000Z",
+    "display_text_range": [
+      15,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T22:17:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132948283580633295"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1747704021341683712",
+          "start": 0,
+          "username": "LinerFunction"
+        },
+        {
+          "end": 20,
+          "id": "1720665183188922368",
+          "start": 15,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132948283580633295",
+    "in_reply_to_user_id": "1747704021341683712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132696796791022058",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LinerFunction @grok 这种物质还有什么别名"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2132696796791022058",
+        "created_at": "2026-12-15T21:17:53.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T22:17:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132948283580633295"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1747704021341683712",
+              "start": 0,
+              "username": "LinerFunction"
+            },
+            {
+              "end": 20,
+              "id": "1720665183188922368",
+              "start": 15,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132948283580633295",
+        "in_reply_to_user_id": "1747704021341683712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132696796791022058",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LinerFunction @grok 这种物质还有什么别名"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1747704021341683712",
+        "conversation_id": "2132696796791022058",
+        "created_at": "2026-12-15T04:38:34.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T05:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132696796791022058"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132696796791022058",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 11517,
+          "like_count": 127,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "未列管毒品——Sucrose，正在青少年群体中传播！这种毒品常以包贩售，成白色小颗粒晶体状，服用这种毒品的人，会让人强烈分泌多巴胺，成瘾性极高，破坏人的奖赏系统，让人内分泌失调，激素失调，血糖失调，对心血管产生危害，更重要的是会对牙齿造成大量伤害！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2132948283580633295",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 349,
+          "like_count": 12000,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1822
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-function",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function",
+                "start": 0,
+                "url": "https://t.co/GOWItROHKa"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2132929505131954461",
+        "name": "超超超级函子酱!🎉SuSuSuPer-FunCTor!",
+        "pinned_tweet_id": "2130721466631258403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1796881686",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130902346477572096/KmeRHIlk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 95,
+          "like_count": 169,
+          "listed_count": 1,
+          "media_count": 154,
+          "tweet_count": 1122
+        },
+        "url": "https://t.co/GOWItROHKa",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132948296788316431",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9525224,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8459,
+          "media_count": 4158416,
+          "tweet_count": 157499670
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

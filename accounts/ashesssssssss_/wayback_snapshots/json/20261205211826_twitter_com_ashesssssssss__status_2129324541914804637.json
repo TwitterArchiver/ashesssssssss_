@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2129192173635858791",
+    "created_at": "2026-12-05T21:18:26.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T22:18:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129324541914804637"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1823854145977376770",
+          "start": 0,
+          "username": "Fantasia_0715"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129324541914804637",
+    "in_reply_to_user_id": "1823854145977376770",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129192173635858791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fantasia_0715 拉拉牛逼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 765,
+        "media_key": "3_2129192165134012417",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxo_kVbkAEp7Fo.jpg",
+        "width": 1240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2129192173635858791",
+        "created_at": "2026-12-05T21:18:26.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129324541914804637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1823854145977376770",
+              "start": 0,
+              "username": "Fantasia_0715"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129324541914804637",
+        "in_reply_to_user_id": "1823854145977376770",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129192173635858791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fantasia_0715 拉拉牛逼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129192165134012417"
+          ]
+        },
+        "author_id": "1823854145977376770",
+        "conversation_id": "2129192173635858791",
+        "created_at": "2026-12-05T12:32:27.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T13:32:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129192173635858791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ncngjj4aZ7",
+              "end": 23,
+              "expanded_url": "https://x.com/Fantasia_0715/status/2129192173635858791/photo/1",
+              "media_key": "3_2129192165134012417",
+              "start": 0,
+              "url": "https://t.co/ncngjj4aZ7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129192173635858791",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129192165134012417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ncngjj4aZ7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2129324541914804637",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 332,
+          "like_count": 11129,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1688
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-14T22:48:16.000Z",
+        "description": "永远年轻，永远荒唐的悲伤。\nFantasía von Amalfitano Baudelaire，叫我幻想集就好。\n文学幽灵|诗人/作家/文学评论家/自由思想家/不可知论者📚|文·艺·哲|后本能现实主义|重抑精分|🔪💊|绝对无政府主义|友所有人|同类求私信\n女儿：@poeta20030715",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 146,
+                "start": 132,
+                "username": "poeta20030715"
+              }
+            ]
+          }
+        },
+        "id": "1823854145977376770",
+        "is_identity_verified": false,
+        "location": "圣特蕾莎大学文学与哲学系",
+        "most_recent_tweet_id": "2129296049391214875",
+        "name": "𝓕𝓪𝓷𝓽𝓪𝓼𝓲𝓪",
+        "pinned_tweet_id": "2074900800976158957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823854145977376770/1794512054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113776808839811072/Vf8hUE5r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 720,
+          "like_count": 1480,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 151
+        },
+        "url": "",
+        "username": "Fantasia_0715",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

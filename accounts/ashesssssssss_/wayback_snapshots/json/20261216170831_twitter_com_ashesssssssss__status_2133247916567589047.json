@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2133247916567589047",
+    "created_at": "2026-12-16T17:08:31.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:08:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133247916567589047"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/takanashino113…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/takanashino113/status/2133238790689091684",
+          "start": 4,
+          "url": "https://t.co/LQJ76QEUYX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133247916567589047",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133238790689091684",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "求天降 https://t.co/LQJ76QEUYX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2133247916567589047",
+        "created_at": "2026-12-16T17:08:31.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:08:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133247916567589047"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/takanashino113…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/takanashino113/status/2133238790689091684",
+              "start": 4,
+              "url": "https://t.co/LQJ76QEUYX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133247916567589047",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133238790689091684",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "求天降 https://t.co/LQJ76QEUYX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105734740376801280",
+        "conversation_id": "2133238790689091684",
+        "created_at": "2026-12-16T16:32:16.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T17:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133238790689091684"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133238790689091684",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 148,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "吃了sns之后差点对暗恋的女生叫妈妈，但克制住了…\n但是她真的好温柔…不反感我割手od，在看到雪兔之后会来提醒我注意消毒，会在我o大了陪我聊天，也会问我要不要换一些别的药o（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133247916567589047",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 353,
+          "like_count": 12110,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1845
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T19:02:36.000Z",
+        "description": "@misaki102113，互关求巡回喵\n中抑重焦/自伤/少许药物滥用/\n友跨🏳️‍⚧️\n直fo代表我认为你是很有趣的人",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "misaki102113"
+              }
+            ]
+          }
+        },
+        "id": "2105734740376801280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133243103083712631",
+        "name": "takanashi hoshino",
+        "pinned_tweet_id": "2125594385001902490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105734740376801280/1796876964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105735877532213248/_3HlbHLZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 757,
+          "like_count": 141,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "takanashino113",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2128946660713930768",
+    "created_at": "2026-12-04T21:16:32.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T22:16:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128961675852423265"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1883843541404913664",
+          "start": 0,
+          "username": "loveDover334499"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128961675852423265",
+    "in_reply_to_user_id": "1883843541404913664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128946660713930768",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@loveDover334499 感觉会变成两败俱伤呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2128946660713930768",
+        "created_at": "2026-12-04T21:16:32.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T22:16:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128961675852423265"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1883843541404913664",
+              "start": 0,
+              "username": "loveDover334499"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128961675852423265",
+        "in_reply_to_user_id": "1883843541404913664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128946660713930768",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@loveDover334499 感觉会变成两败俱伤呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883843541404913664",
+        "conversation_id": "2128946660713930768",
+        "created_at": "2026-12-04T20:16:52.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:16:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128946660713930768"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128946660713930768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得爱情是美的，古今中外无数赞美爱的人与诗歌，人生体验要过爱情才会惊叹于此的美好。但我真的不想谈啊，我觉得我已经没有爱人的能力了，被我爱上的人一定不会因我幸福，如果我爱上了谁的话最后一定只剩痛苦，所以我真心希望我永远不会爱上谁就好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2128961675852423265",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 263,
+          "following_count": 330,
+          "like_count": 10955,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1669
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-27T11:44:47.000Z",
+        "description": "11年/♀/ENFP/学生/自殤/躁郁/情绪不稳定\n除此之外喜欢游戏/动漫/各种cp同人\n\n基本都会回关哦，来和我做朋友吧！——请叫我白日喵(ฅ⁍̴̀◊⁍̴́)و ̑̑\n\n也许这个是病み垢？❍⩊❍\n\n想发什么发什么哦，我的话`⎚⩊⎚´",
+        "id": "1883843541404913664",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2128946660713930768",
+        "name": "白日梦电台",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883843541404913664/1779458612",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098666877363118081/-qmvqvyU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245,
+          "following_count": 739,
+          "like_count": 9943,
+          "listed_count": 2,
+          "media_count": 14,
+          "tweet_count": 626
+        },
+        "url": "",
+        "username": "loveDover334499",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

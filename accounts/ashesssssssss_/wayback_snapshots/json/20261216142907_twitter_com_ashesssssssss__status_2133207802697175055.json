@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2133086694736003420",
+    "created_at": "2026-12-16T14:29:07.000Z",
+    "display_text_range": [
+      26,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T15:29:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133207802697175055"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "3013093352",
+          "start": 0,
+          "username": "yuda5_8964"
+        },
+        {
+          "end": 25,
+          "id": "2066629255577182208",
+          "start": 12,
+          "username": "Antares04_64"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133207802697175055",
+    "in_reply_to_user_id": "3013093352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133207147702079803",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuda5_8964 @Antares04_64 神tm癌症"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2133086694736003420",
+        "created_at": "2026-12-16T14:29:07.000Z",
+        "display_text_range": [
+          26,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T15:29:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133207802697175055"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "3013093352",
+              "start": 0,
+              "username": "yuda5_8964"
+            },
+            {
+              "end": 25,
+              "id": "2066629255577182208",
+              "start": 12,
+              "username": "Antares04_64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133207802697175055",
+        "in_reply_to_user_id": "3013093352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133207147702079803",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuda5_8964 @Antares04_64 神tm癌症"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3013093352",
+        "conversation_id": "2133086694736003420",
+        "created_at": "2026-12-16T14:26:31.000Z",
+        "display_text_range": [
+          30,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T15:26:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133207147702079803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            },
+            {
+              "end": 29,
+              "id": "2066629255577182208",
+              "start": 16,
+              "username": "Antares04_64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133207147702079803",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133200789074280852",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ @Antares04_64 得那个癌症和带状疱疹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133207802697175055",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 351,
+          "like_count": 12088,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1840
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "主人@0508dxm 防炸@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 2,
+                "username": "0508dxm"
+              },
+              {
+                "end": 24,
+                "start": 13,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7Kme9"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "除了空白账号都会回",
+        "most_recent_tweet_id": "2133207147702079803",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 521,
+          "like_count": 33996,
+          "listed_count": 1,
+          "media_count": 192,
+          "tweet_count": 3286
+        },
+        "url": "https://t.co/yymNQ7Kme9",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T21:10:54.000Z",
+        "description": "你好,你可以叫我煜或者04/ODer💊/双相/记忆力很差/自伤/生产日期:2010.9.8♂/正在学习药理学🧬/非必要不建证🏳️/喜欢同类看见会直接回/病娇?/欢迎私信互fo喵/家长完全放弃党😣…\n(这里是煜4.1)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "valence.top/ask/guw8bfpfa",
+                "end": 23,
+                "expanded_url": "https://valence.top/ask/guw8bfpfa",
+                "start": 0,
+                "url": "https://t.co/fQaT7HG38u"
+              }
+            ]
+          }
+        },
+        "id": "2066629255577182208",
+        "is_identity_verified": false,
+        "location": "＃心宿二",
+        "most_recent_tweet_id": "2133188393970614340",
+        "name": "煜",
+        "pinned_tweet_id": "2101331999436980589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066629255577182208/1790380516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066633487910866944/1KdcHk1w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239,
+          "following_count": 74,
+          "like_count": 1374,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 764
+        },
+        "url": "https://t.co/fQaT7HG38u",
+        "username": "Antares04_64",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2133142987614093505",
+    "created_at": "2026-12-16T10:11:34.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T11:11:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133142987614093505"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Bolimantou/sta…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/Bolimantou/status/2133015963381662150",
+          "start": 4,
+          "url": "https://t.co/iFkqTr2aX4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133142987614093505",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133015963381662150",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "理想型 https://t.co/iFkqTr2aX4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2066,
+        "media_key": "3_2133015940430516224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZn-slWbUAAUVP7.jpg",
+        "width": 4093
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2133142987614093505",
+        "created_at": "2026-12-16T10:11:34.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T11:11:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133142987614093505"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Bolimantou/sta…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/Bolimantou/status/2133015963381662150",
+              "start": 4,
+              "url": "https://t.co/iFkqTr2aX4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133142987614093505",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133015963381662150",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "理想型 https://t.co/iFkqTr2aX4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133015940430516224"
+          ]
+        },
+        "author_id": "1750621119445651456",
+        "conversation_id": "2133015963381662150",
+        "created_at": "2026-12-16T01:46:49.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T02:46:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133015963381662150"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 112,
+              "start": 109,
+              "tag": "伪娘"
+            },
+            {
+              "end": 116,
+              "start": 113,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nicnsJSuG9",
+              "end": 140,
+              "expanded_url": "https://x.com/Bolimantou/status/2133015963381662150/photo/1",
+              "media_key": "3_2133015940430516224",
+              "start": 117,
+              "url": "https://t.co/nicnsJSuG9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133015963381662150",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133015940430516224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1730,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为什么要丢下我啊，不是说好要在一起一辈子吗...？为什么就这样走了啊...为什么啊？和你说话的那个女生你很喜欢她吗？你想和她在一起吗？你要离开我了吗？你要逼死我吗？为什么要这样对我？我会一直看着你...直到永远...\n#伪娘 #男娘 https://t.co/nicnsJSuG9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133142987614093505",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 351,
+          "like_count": 12072,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1833
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-25T20:46:25.000Z",
+        "description": "只是一个馒头（药物上瘾/依存中毒/铃原树）",
+        "id": "1750621119445651456",
+        "is_identity_verified": false,
+        "location": "郑州",
+        "most_recent_tweet_id": "2133041751531422105",
+        "name": "玻璃馒头ღ",
+        "pinned_tweet_id": "2060744255870799879",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1750621119445651456/1724335769",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070944595551162368/zMxc1cs5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6859,
+          "following_count": 1161,
+          "like_count": 3058,
+          "listed_count": 14,
+          "media_count": 509,
+          "tweet_count": 1675
+        },
+        "url": "",
+        "username": "Bolimantou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

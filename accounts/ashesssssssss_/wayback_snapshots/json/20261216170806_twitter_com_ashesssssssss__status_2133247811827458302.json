@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2133247811827458302",
+    "created_at": "2026-12-16T17:08:06.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:08:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133247811827458302"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yuda5_8964/sta…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/yuda5_8964/status/2133245787312418913",
+          "start": 5,
+          "url": "https://t.co/DrT8S9Qoyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133247811827458302",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133245787312418913",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跳了跳了 https://t.co/DrT8S9Qoyu"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2133247811827458302",
+        "created_at": "2026-12-16T17:08:06.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133247811827458302"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuda5_8964/sta…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/yuda5_8964/status/2133245787312418913",
+              "start": 5,
+              "url": "https://t.co/DrT8S9Qoyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133247811827458302",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133245787312418913",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跳了跳了 https://t.co/DrT8S9Qoyu"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3013093352",
+        "conversation_id": "2133245787312418913",
+        "created_at": "2026-12-16T17:00:04.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133245787312418913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuda5_8964/sta…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/yuda5_8964/status/2133243365517062217",
+              "start": 5,
+              "url": "https://t.co/BzF9EXW0st"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133245787312418913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133243365517062217",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跳了跳了 https://t.co/BzF9EXW0st"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133247811827458302",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 353,
+          "like_count": 12108,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1844
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "主人@0508dxm 防炸@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 2,
+                "username": "0508dxm"
+              },
+              {
+                "end": 24,
+                "start": 13,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7Kme9"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "除了空白账号都会回",
+        "most_recent_tweet_id": "2133247641886900642",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 583,
+          "following_count": 523,
+          "like_count": 34070,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3296
+        },
+        "url": "https://t.co/yymNQ7Kme9",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

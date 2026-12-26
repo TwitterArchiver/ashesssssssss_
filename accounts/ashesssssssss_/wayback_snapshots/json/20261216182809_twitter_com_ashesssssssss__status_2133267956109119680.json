@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2133267956109119680",
+    "created_at": "2026-12-16T18:28:09.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T19:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133267956109119680"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GertrudMan6650…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/GertrudMan66504/status/2133226627677168051",
+          "start": 23,
+          "url": "https://t.co/aXAzD8Lts5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133267956109119680",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133226627677168051",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我现在只想赶紧睡觉度过我糟糕死了妈一样的日子 https://t.co/aXAzD8Lts5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2133267956109119680",
+        "created_at": "2026-12-16T18:28:09.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T19:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133267956109119680"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GertrudMan6650…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/GertrudMan66504/status/2133226627677168051",
+              "start": 23,
+              "url": "https://t.co/aXAzD8Lts5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133267956109119680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133226627677168051",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我现在只想赶紧睡觉度过我糟糕死了妈一样的日子 https://t.co/aXAzD8Lts5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1766616136936759296",
+        "conversation_id": "2133226627677168051",
+        "created_at": "2026-12-16T15:43:56.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T16:43:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133226627677168051"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133226627677168051",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 315,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我现在只想赶紧睡觉度过我糟糕死了妈一样的日子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133267956109119680",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 354,
+          "like_count": 12165,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1861
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-10T00:04:56.000Z",
+        "description": "防炸:@LeidaMauri15569                                                                           永远怀念:@OTxiashu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "LeidaMauri15569"
+              },
+              {
+                "end": 108,
+                "start": 99,
+                "username": "OTxiashu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ot78725",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ot78725",
+                "start": 0,
+                "url": "https://t.co/S7HTaFqgJ8"
+              }
+            ]
+          }
+        },
+        "id": "1766616136936759296",
+        "is_identity_verified": false,
+        "location": "沃尔库塔-5",
+        "most_recent_tweet_id": "2133251246207406301",
+        "name": "OT夏树",
+        "pinned_tweet_id": "2128395535493320903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766616136936759296/1795359721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 260,
+          "like_count": 2587,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 728
+        },
+        "url": "https://t.co/S7HTaFqgJ8",
+        "username": "GertrudMan66504",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

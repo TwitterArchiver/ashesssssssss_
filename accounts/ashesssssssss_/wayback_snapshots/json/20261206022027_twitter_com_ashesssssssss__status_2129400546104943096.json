@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2129048757593653743",
+    "created_at": "2026-12-06T02:20:27.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T03:20:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129400546104943096"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1935107832627761152",
+          "start": 0,
+          "username": "_WithoutPain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129400546104943096",
+    "in_reply_to_user_id": "1935107832627761152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129048757593653743",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_WithoutPain 祝早日染上黑金"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2670,
+        "media_key": "3_2129048749628637185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYvmjr8awAEACkW.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2129048757593653743",
+        "created_at": "2026-12-06T02:20:27.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T03:20:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129400546104943096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1935107832627761152",
+              "start": 0,
+              "username": "_WithoutPain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129400546104943096",
+        "in_reply_to_user_id": "1935107832627761152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129048757593653743",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_WithoutPain 祝早日染上黑金"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129048749628637185"
+          ]
+        },
+        "author_id": "1935107832627761152",
+        "conversation_id": "2129048757593653743",
+        "created_at": "2026-12-05T03:02:34.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:02:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129048757593653743"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ux9Bo98Vrc",
+              "end": 42,
+              "expanded_url": "https://x.com/_WithoutPain/status/2129048757593653743/photo/1",
+              "media_key": "3_2129048749628637185",
+              "start": 19,
+              "url": "https://t.co/Ux9Bo98Vrc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129048757593653743",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129048749628637185"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 104,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每日推荐推给我这首  特别特别的好听 https://t.co/Ux9Bo98Vrc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2129400546104943096",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122801017570103296/dENCI05i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 333,
+          "like_count": 11140,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 1696
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T22:50:45.000Z",
+        "description": "=汣（じゆう）/ 自由\n173cm/48kg\n🏳️‍🌈 LGBTQ+ friendly\nOD💊  🚬 🍺\n心は無性別 / 心理无性别\nhttps://t.co/w5CbA6hNxi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pain12450",
+                "end": 90,
+                "expanded_url": "https://ngl.link/pain12450",
+                "start": 67,
+                "url": "https://t.co/w5CbA6hNxi"
+              }
+            ]
+          }
+        },
+        "id": "1935107832627761152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129257081232564462",
+        "name": "汣（じゆう）",
+        "pinned_tweet_id": "2112523225255252081",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935107832627761152/1781870997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106626202727538688/ZhwIjcnb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333,
+          "following_count": 141,
+          "like_count": 4717,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 1145
+        },
+        "url": "",
+        "username": "_WithoutPain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

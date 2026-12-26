@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2133198929156341993",
+    "created_at": "2026-12-16T18:13:03.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T19:13:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133264155683737685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2118329218924937216",
+          "start": 0,
+          "username": "eszolam04"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133264155683737685",
+    "in_reply_to_user_id": "2118329218924937216",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133262978556580201",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@eszolam04 大狗大狗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2133198929156341993",
+        "created_at": "2026-12-16T18:13:03.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T19:13:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133264155683737685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2118329218924937216",
+              "start": 0,
+              "username": "eszolam04"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133264155683737685",
+        "in_reply_to_user_id": "2118329218924937216",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133262978556580201",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@eszolam04 大狗大狗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118329218924937216",
+        "conversation_id": "2133198929156341993",
+        "created_at": "2026-12-16T18:08:22.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T19:08:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133262978556580201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1908794052973084672",
+              "start": 0,
+              "username": "ashesssssssss_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133262978556580201",
+        "in_reply_to_user_id": "1908794052973084672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133262866853839064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashesssssssss_ 咀嚼东西让我有安全感"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133264155683737685",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 354,
+          "like_count": 12149,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1858
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T13:07:55.000Z",
+        "description": "重度抑郁/MtF/xx空间碎碎念/法西斯分子&纯键证人别fo/尊重LGBT+欢迎互fo\n23.4.1_HRT",
+        "id": "2118329218924937216",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️",
+        "most_recent_tweet_id": "2133263745304674788",
+        "name": "饺子馄饨在天堂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118329218924937216/1797444638",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133263407038316544/OP3IZ1Z1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 59,
+          "like_count": 257,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 199
+        },
+        "url": "",
+        "username": "eszolam04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1908794052973084672",
+    "conversation_id": "2132804870491013187",
+    "created_at": "2026-12-16T20:45:10.000Z",
+    "display_text_range": [
+      8,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T21:45:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133302437612277850"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "848081553368416256",
+          "start": 0,
+          "username": "DeepAI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133302437612277850",
+    "in_reply_to_user_id": "848081553368416256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132804870491013187",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DeepAI 妈妈能送我点token吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2132804828476633088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZk-sQCWcAAjmoT.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908794052973084672",
+        "conversation_id": "2132804870491013187",
+        "created_at": "2026-12-16T20:45:10.000Z",
+        "display_text_range": [
+          8,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T21:45:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133302437612277850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "848081553368416256",
+              "start": 0,
+              "username": "DeepAI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133302437612277850",
+        "in_reply_to_user_id": "848081553368416256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132804870491013187",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DeepAI 妈妈能送我点token吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132804828476633088"
+          ]
+        },
+        "author_id": "848081553368416256",
+        "conversation_id": "2132804870491013187",
+        "created_at": "2026-12-15T11:48:01.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T12:48:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132804870491013187"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "DeepAI Code is a free coding AI that helps you build features, fix bugs and edit your project. Available for Mac, Windows and Linux. No credit card or API key required.",
+              "display_url": "deepai.org/chat/ai-code",
+              "end": 149,
+              "expanded_url": "https://deepai.org/chat/ai-code",
+              "images": [
+                {
+                  "height": 830,
+                  "url": "https://pbs.twimg.com/news_img/2131404306045698048/ox3Fm5Gf?format=jpg&name=orig",
+                  "width": 1328
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2131404306045698048/ox3Fm5Gf?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 126,
+              "status": 200,
+              "title": "Coding AI: Free Coding Agent for Mac, Windows and Linux | DeepAI",
+              "unwound_url": "https://deepai.org/chat/ai-code",
+              "url": "https://t.co/DM4IdCDvJ8"
+            },
+            {
+              "display_url": "pic.x.com/FSUUYNaZ3v",
+              "end": 173,
+              "expanded_url": "https://x.com/DeepAI/status/2132804870491013187/photo/1",
+              "media_key": "3_2132804828476633088",
+              "start": 150,
+              "url": "https://t.co/FSUUYNaZ3v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132804870491013187",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2132804828476633088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 124,
+          "impression_count": 130214,
+          "like_count": 288,
+          "quote_count": 1,
+          "reply_count": 41,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "DeepSeek V4.1 Flash 1214 just landed in DeepAI Code.\n\n~0.1 Theos per request. Your free daily Theos cover it.\n\nDownload free: https://t.co/DM4IdCDvJ8 https://t.co/FSUUYNaZ3v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-06T08:09:09.000Z",
+        "description": "he/him\n剧烈抑郁中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sheep60741",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sheep60741",
+                "start": 0,
+                "url": "https://t.co/6mWAUflkte"
+              }
+            ]
+          }
+        },
+        "id": "1908794052973084672",
+        "is_identity_verified": false,
+        "location": "同类互fo谢谢喵",
+        "most_recent_tweet_id": "2133302437612277850",
+        "name": "Ashessssss",
+        "pinned_tweet_id": "2118857830375817442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908794052973084672/1776268667",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131735557839704064/Q3DhZBy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 359,
+          "like_count": 12220,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 1876
+        },
+        "url": "https://t.co/6mWAUflkte",
+        "username": "ashesssssssss_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-01T07:56:13.000Z",
+        "description": "DeepAI Code. Your new favorite coding agent - https://t.co/H1iml3yNDV \nJoin Discord! https://t.co/xD7XMPnZDY\n\nFor support email team@deepai.org",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "deepai.org/chat/ai-code",
+                "end": 69,
+                "expanded_url": "https://deepai.org/chat/ai-code",
+                "start": 46,
+                "url": "https://t.co/H1iml3yNDV"
+              },
+              {
+                "display_url": "discord.gg/jYEgp5T5gY",
+                "end": 108,
+                "expanded_url": "https://discord.gg/jYEgp5T5gY",
+                "start": 85,
+                "url": "https://t.co/xD7XMPnZDY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "deepai.org",
+                "end": 23,
+                "expanded_url": "https://deepai.org",
+                "start": 0,
+                "url": "https://t.co/DjfFZsq5uW"
+              }
+            ]
+          }
+        },
+        "id": "848081553368416256",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2132969689454428371",
+        "name": "DeepAI",
+        "pinned_tweet_id": "2131753110884266279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/848081553368416256/1796412006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128932369801560064/IUzTMj1I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59673,
+          "following_count": 1388,
+          "like_count": 3158,
+          "listed_count": 651,
+          "media_count": 724,
+          "tweet_count": 45144
+        },
+        "url": "https://t.co/DjfFZsq5uW",
+        "username": "DeepAI",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}
